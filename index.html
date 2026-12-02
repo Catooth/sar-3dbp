@@ -34,7 +34,7 @@
   <style>
     :root {
       color-scheme: light;
-      --background: #f4f6f7;
+      --background: #eef2f3;
       --foreground: #172024;
       --card: #ffffff;
       --card-foreground: #172024;
@@ -47,7 +47,7 @@
       --accent: #dce9e4;
       --accent-foreground: #183a2e;
       --destructive: #b3261e;
-      --border: #cfd7da;
+      --border: #d6dfe2;
       --input: #bfc9cd;
       --ring: #287a61;
       --viz-series-1: #2f8065;
@@ -69,7 +69,7 @@
     }
     button:disabled { cursor: not-allowed; opacity: .45; }
     h2, p { margin-top: 0; }
-    h2 { margin-bottom: 6px; font-size: 1rem; font-weight: 500; }
+    h2 { margin-bottom: 8px; font-size: 14px; font-weight: 650; }
 
     .app-shell { min-height: 100vh; display: grid; grid-template-rows: auto minmax(0, 1fr); }
     .topbar {
@@ -78,7 +78,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding: 10px 16px;
+      padding: 9px clamp(12px, 1.4vw, 24px);
       border-bottom: 1px solid var(--border);
       background: var(--card);
     }
@@ -103,7 +103,7 @@
       background: var(--primary);
       font-weight: 500;
     }
-    .brand-name { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.2; }
+    .brand-name { margin: 0; font-size: 1rem; font-weight: 650; line-height: 1.2; }
     .status-line { display: flex; align-items: center; gap: 8px; min-width: 0; color: var(--muted-foreground); }
     .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--viz-series-1); flex: 0 0 auto; }
     .status-dot.busy { background: var(--viz-series-2); }
@@ -126,11 +126,16 @@
     .btn-primary:hover:not(:disabled) { background: #334147; }
     .btn-ghost { background: transparent; }
 
-    .workspace { min-height: 0; display: grid; grid-template-columns: 286px minmax(0, 1fr) 292px; }
-    .side-panel { min-width: 0; min-height: 0; overflow-y: auto; padding: 10px 16px; background: var(--card); font-size: 13px; line-height: 1.3; }
-    .side-panel.left { border-right: 1px solid var(--border); }
-    .side-panel.right { border-left: 1px solid var(--border); }
-    .panel-section { padding: 0 0 7px; margin: 0 0 7px; border-bottom: 1px solid var(--border); }
+    .workspace {
+      min-height: 0;
+      display: grid;
+      grid-template-columns: clamp(224px, 19vw, 300px) minmax(0, 1fr) clamp(242px, 20vw, 320px);
+      gap: 10px;
+      padding: 10px;
+    }
+    .panel-switch { display: none; }
+    .side-panel { min-width: 0; min-height: 0; overflow: auto; padding: clamp(10px, 1vw, 16px); border: 1px solid var(--border); border-radius: 10px; background: var(--card); font-size: 13px; line-height: 1.3; }
+    .panel-section { padding: 0 0 8px; margin: 0 0 8px; border-bottom: 1px solid var(--border); }
     .panel-section:last-child { border-bottom: 0; margin-bottom: 0; }
 
     .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
@@ -162,46 +167,42 @@
     .sidebar-credit { display: grid; gap: 4px; }
     .sidebar-credit a { justify-self: start; color: inherit; }
 
-    .scene-panel { position: relative; min-width: 0; min-height: 620px; overflow: hidden; background: #687580; }
+    .scene-panel { position: relative; min-width: 0; min-height: 480px; overflow: hidden; border-radius: 10px; background: #687580; }
     #scene-host { position: absolute; inset: 0; }
     #scene-host canvas { display: block; width: 100%; height: 100%; }
     .scene-hud {
       position: absolute;
-      left: 14px;
-      top: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
+      inset: 12px 12px auto;
       pointer-events: none;
     }
     .viz-badge {
       display: inline-flex;
       align-items: center;
-      min-height: 28px;
-      padding: 4px 8px;
-      border-radius: 4px;
-      background: rgba(255,255,255,.9);
-      border: 1px solid rgba(151,165,171,.65);
-      color: var(--foreground);
-      backdrop-filter: blur(5px);
+      padding: 5px 9px;
+      border-radius: 6px;
+      background: rgba(23, 32, 36, .87);
+      color: #fff;
+      font-size: 12px;
     }
     .metric-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
-    .card { border: 1px solid var(--border); border-radius: 5px; background: var(--card); color: var(--card-foreground); padding: 4px 7px; }
+    .card { min-width: 0; border-radius: 6px; background: #f1f5f5; padding: 5px 8px; }
     .viz-stat-label { color: var(--muted-foreground); }
-    .viz-stat-value { font-weight: 600; font-variant-numeric: tabular-nums; }
+    .viz-stat-value { font-size: 15px; line-height: 1.15; font-weight: 650; font-variant-numeric: tabular-nums; }
+    #util-value { color: #216451; }
     .slot-row, .queue-row {
-      min-height: 21px;
+      min-height: 23px;
       display: grid;
-      grid-template-columns: 5em minmax(0, 1fr);
+      grid-template-columns: 3.25em minmax(0, 1fr) auto;
       align-items: center;
-      gap: 5px;
-      border-bottom: 1px solid var(--border);
+      gap: 8px;
+      border-bottom: 1px solid #e8edef;
     }
     .slot-row:last-child, .queue-row:last-child { border-bottom: 0; }
     .slot-key { color: var(--muted-foreground); white-space: nowrap; }
-    .pkg-inline { display: flex; align-items: center; gap: 7px; min-width: 0; }
+    .pkg-inline { display: flex; align-items: center; gap: 5px; min-width: 0; font-variant-numeric: tabular-nums; }
     .tiny-swatch { width: 10px; height: 10px; border-radius: 2px; background: var(--pkg-color); flex: 0 0 auto; }
-    .pkg-inline span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .pkg-inline span:last-child { overflow-wrap: anywhere; }
+    .queue-state { color: var(--muted-foreground); background: var(--muted); border-radius: 4px; padding: 1px 4px; font-size: 11px; }
     .empty { color: var(--muted-foreground); }
     .event-log { max-height: 180px; overflow-y: auto; }
     .event-log:focus-visible { outline: 2px solid var(--ring); outline-offset: -2px; }
@@ -217,43 +218,46 @@
       .app-shell { height: 100dvh; min-height: 0; }
       .workspace { grid-template-rows: minmax(0, 1fr); }
       .scene-panel { min-height: 0; }
-      .side-panel.right { display: flex; flex-direction: column; }
-      .side-panel.right .panel-section { flex-shrink: 0; }
+      .side-panel { display: flex; flex-direction: column; }
+      .side-panel .panel-section { flex-shrink: 0; }
+      .sidebar-credit { margin-top: auto; padding-top: 4px; }
       .side-panel.right .event-section { display: flex; flex: 1 0 4em; flex-direction: column; min-height: 0; padding-bottom: 0; }
       .event-section .event-log { min-height: 0; max-height: none; }
     }
-    @media (min-width: 900px) and (max-width: 1050px) {
-      .workspace { grid-template-columns: 252px minmax(0, 1fr) 276px; }
-      .side-panel { padding-inline: 12px; }
+    @media (min-width: 900px) and (max-height: 700px) {
+      .workspace { grid-template-columns: clamp(248px, 19vw, 300px) minmax(0, 1fr) clamp(266px, 20vw, 320px); gap: 8px; padding: 8px; }
+      .side-panel { padding-block: 8px; }
+      .panel-section { padding-bottom: 5px; margin-bottom: 5px; }
+      .slot-row, .queue-row { min-height: 21px; }
     }
     @media (max-width: 899px) {
-      .workspace { grid-template-columns: 248px minmax(0, 1fr); }
-      .side-panel.right { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-      .side-panel.right .panel-section { border-bottom: 0; margin: 0; padding: 0; }
+      .app-shell { display: block; }
+      .workspace { grid-template-columns: minmax(0, 1fr); grid-template-areas: "scene" "switch" "panel"; }
+      .scene-panel { grid-area: scene; min-height: 0; height: clamp(250px, 51dvh, 500px); }
+      .panel-switch { grid-area: switch; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; border-radius: 8px; padding: 4px; background: #dfe7e9; }
+      .panel-switch .btn { border-color: transparent; background: transparent; color: var(--muted-foreground); }
+      .panel-switch .btn[aria-pressed="true"] { background: var(--card); color: var(--foreground); font-weight: 650; }
+      .side-panel { grid-area: panel; overflow: visible; }
+      .workspace[data-panel="status"] .side-panel.left,
+      .workspace[data-panel="settings"] .side-panel.right { display: none; }
+      .source-state { white-space: normal; overflow-wrap: anywhere; }
     }
     @media (max-width: 760px) {
-      .app-shell { display: block; }
-      .topbar { align-items: flex-start; flex-direction: column; }
-      .toolbar { width: 100%; justify-content: flex-start; }
-      .workspace { display: flex; flex-direction: column; }
-      .side-panel { overflow: visible; }
-      .side-panel.left { border-right: 0; border-bottom: 1px solid var(--border); }
-      .source-state { white-space: normal; overflow-wrap: anywhere; }
-      .scene-panel { min-height: 590px; height: 72vh; order: 2; }
-      .side-panel.right { order: 3; display: block; border-top: 1px solid var(--border); }
-      .side-panel.right .panel-section { border-bottom: 1px solid var(--border); margin-bottom: 10px; padding-bottom: 10px; }
-      .status-line { width: 100%; }
+      .topbar { display: grid; grid-template-columns: minmax(0, 1fr); gap: 7px; }
+      .topbar-leading { justify-content: space-between; }
+      .toolbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+      .toolbar .btn { padding-inline: 4px; }
+      .status-line { font-size: 12px; }
     }
     @media (max-width: 420px) {
-      .topbar, .side-panel { padding-left: 12px; padding-right: 12px; }
-      .topbar-leading { width: 100%; }
-      .toolbar .btn { flex: 1 1 auto; }
-      .scene-panel { min-height: 560px; }
+      .workspace { gap: 7px; padding: 7px; }
+      .brand-name { font-size: 14px; }
+      .scene-panel { height: clamp(235px, 42dvh, 380px); }
     }
   </style>
   <script defer src="./vendor/three.js"></script>
   <script defer src="./vendor/OrbitControls.js"></script>
-  <script defer src="./app.js?v=ui-8"></script>
+  <script defer src="./app.js?v=ui-9"></script>
 </head>
 <body>
   <div class="app-shell" id="bpp-app">
@@ -281,8 +285,12 @@
       </div>
     </header>
 
-    <main class="workspace">
-      <aside class="side-panel left" aria-label="Trajectory and experiment configuration" data-i18n-aria-label="trajectoryConfigAria">
+    <main class="workspace" data-panel="status">
+      <div class="panel-switch" role="group" aria-label="Replay panels" data-i18n-aria-label="replayPanels">
+        <button class="btn" type="button" data-panel-choice="status" aria-pressed="true" aria-controls="replay-status" data-i18n="packingStatus">Packing status</button>
+        <button class="btn" type="button" data-panel-choice="settings" aria-pressed="false" aria-controls="replay-settings" data-i18n="panelSettings">Settings</button>
+      </div>
+      <aside class="side-panel left" id="replay-settings" aria-label="Trajectory and experiment configuration" data-i18n-aria-label="trajectoryConfigAria">
         <section class="panel-section">
           <h2 data-i18n="trajectoryLibrary">Trajectory library</h2>
           <div class="source-stack">
@@ -305,7 +313,7 @@
               <input class="form-control" id="m-input" type="number" min="2" readonly>
             </label>
           </div>
-          <p class="field-note text-small"><span data-i18n="bufferCapacity">Buffer capacity:</span> <span id="capacity-label">—</span><span data-i18n="bufferRule">. M must be greater than K.</span></p>
+          <p class="field-note text-small"><span data-i18n="bufferCapacity">Buffer capacity:</span> <span id="capacity-label">—</span></p>
           <dl class="config-facts text-small">
             <div><dt data-i18n="dataType">Data type</dt><dd id="data-type-value">—</dd></div>
             <div><dt data-i18n="resolutionR">Resolution R</dt><dd id="resolution-value">—</dd></div>
@@ -345,14 +353,12 @@
 
       <section class="scene-panel" aria-label="Online 3D bin-packing replay" data-i18n-aria-label="sceneAria">
         <div id="scene-host"></div>
-        <div class="scene-hud" aria-hidden="true">
-          <span class="viz-badge" id="phase-badge">Waiting for trajectory</span>
+        <div class="scene-hud">
           <span class="viz-badge" id="belt-badge">Conveyor idle</span>
-          <span class="viz-badge" id="config-badge">K — · M — · R — · O —</span>
         </div>
       </section>
 
-      <aside class="side-panel right" aria-label="Experiment status" data-i18n-aria-label="experimentStatus">
+      <aside class="side-panel right" id="replay-status" aria-label="Experiment status" data-i18n-aria-label="experimentStatus">
         <section class="panel-section">
           <h2 data-i18n="packingStatus">Packing status</h2>
           <div class="metric-grid">

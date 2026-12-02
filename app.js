@@ -23,7 +23,6 @@
         bufferConfigK: 'Buffer window K',
         visibleQueueM: 'Visible queue M',
         bufferCapacity: 'Buffer capacity:',
-        bufferRule: '. M must be greater than K.',
         dataType: 'Data type',
         experiment: 'Experiment',
         resolutionR: 'Resolution R',
@@ -40,6 +39,8 @@
         conveyorMoving: 'Conveyor stepping',
         experimentStatus: 'Experiment status',
         packingStatus: 'Packing status',
+        panelSettings: 'Settings',
+        replayPanels: 'Replay panels',
         utilization: 'Space utilization',
         packed: 'Packed',
         bufferUse: 'Buffer use',
@@ -100,18 +101,18 @@
         paused: 'Paused',
         resumed: 'Playback resumed',
         empty: 'Empty',
-        queueHead: 'Queue head',
+        queueHead: 'Head',
         noBufferSlots: 'K=1, no buffer slots',
         slot: 'Slot {slot}',
         emptyQueue: 'Conveyor queue is empty',
-        waitingWindow: 'waiting to enter window',
+        waitingWindow: 'Waiting',
+        waitingWindowDetail: 'Waiting to enter the candidate window',
         noEvents: 'No events yet',
         readingTrajectories: 'Loading the trajectory library...',
         noTrajectories: 'No trajectory files',
         libraryEmpty: 'The trajectory library is empty.',
         trajectoriesAvailable: '{count} trajectories available',
         staticLibraryUnavailable: 'The published trajectory library could not be loaded',
-        sourcePath: '{path}',
         eventReplenish: 'Replenish',
         eventBuffer: 'Buffer',
         eventPack: 'Pack',
@@ -123,17 +124,18 @@
         messagePack: '#{id} -> ({x}, {y}, {z})',
         messageDecision: 'step {step} selected #{id}',
         messageComplete: 'Played {count} decision steps',
-        messageLoad: '{label} · {dataType} · K{K} M{M} R{R} O{O}'
+        messageLoad: 'Episode {episode} · {dataType}',
+        trajectoryEpisode: '{dataType} · Episode {episode}'
       },
       zh: {
         threeMissing: 'Three.js 未加载', missingElements: '页面缺少元素：{elements}', loadingTrajectories: '正在读取轨迹',
         replayControls: '回放控制', play: '播放', pause: '暂停', resume: '继续', stepDecision: '单步决策', reset: '复位',
         trajectoryConfigAria: '轨迹与实验配置', trajectoryLibrary: '轨迹库', trajectoryFile: '轨迹文件', refresh: '刷新',
-        environmentConfig: '环境配置', bufferConfigK: '缓冲配置 K', visibleQueueM: '可见队列 M', bufferCapacity: '缓冲实际容量：', bufferRule: '，且 M 必须大于 K。',
+        environmentConfig: '环境配置', bufferConfigK: '缓冲配置 K', visibleQueueM: '可见队列 M', bufferCapacity: '缓冲实际容量：',
         dataType: '数据类型', experiment: '实验', resolutionR: '分辨率 R', orientationCountO: '旋转数 O', playbackSettings: '播放设置', language: '语言',
         animationSpeed: '动画速度', speedMultiplier: '动画速度倍率', conveyorAnimation: '显示传送带步进动画', packageLabels: '显示包裹顶部数字标签',
         sceneAria: '在线三维装箱轨迹回放', waitingTrajectory: '等待轨迹', conveyorIdle: '传送带待机', conveyorMoving: '传送带步进',
-        experimentStatus: '实验状态', packingStatus: '装箱状态', utilization: '空间利用率', packed: '已装箱', bufferUse: '缓冲占用', decisionStep: '决策步',
+        experimentStatus: '实验状态', packingStatus: '装箱状态', panelSettings: '设置', replayPanels: '回放面板', utilization: '空间利用率', packed: '已装箱', bufferUse: '缓冲占用', decisionStep: '决策步',
         bufferSlots: '缓冲槽', visibleQueue: '可见传送队列', eventStream: '事件流', integerMinimum: '{field} 必须是大于等于 {minimum} 的整数', vectorLength: '{field} 必须包含三个值',
         traceRootObject: '轨迹根节点必须是对象', unsupportedSchema: '不支持 schema：{schema}，需要 {expected}', invalidRotations: 'allowed_rotations 非法', kMismatch: 'experiment.K 与 candidate_k 不一致',
         mGreaterK: '可见队列 M 必须大于缓冲配置 K', rMismatch: 'R 必须等于 container.size_vox[0]', oMismatch: 'O 必须等于 allowed_rotations 的数量', packagesEmpty: 'packages 不能为空',
@@ -147,13 +149,13 @@
         afterQueueMismatch: 'step {step} 的 visible_queue_after 与播放结果不一致', afterBufferMismatch: 'step {step} 的 buffer_after 与播放结果不一致', afterWindowMismatch: 'step {step} 的 window_after 与播放结果不一致',
         waitingStep: '等待 step {step}', playbackFailed: '播放失败：{message}', replayComplete: '轨迹播放完成', traceLoaded: '轨迹已加载', loadingFile: '正在加载 {name}', loadFailed: '加载失败：{message}',
         libraryUnavailable: '无法读取轨迹目录', paused: '已暂停', resumed: '继续播放', empty: '空', queueHead: '队首',
-        noBufferSlots: 'K=1，无缓冲槽', slot: '槽 {slot}', emptyQueue: '传送队列为空', waitingWindow: '待进入窗口', noEvents: '暂无事件',
+        noBufferSlots: 'K=1，无缓冲槽', slot: '槽 {slot}', emptyQueue: '传送队列为空', waitingWindow: '等待', waitingWindowDetail: '等待进入候选窗口', noEvents: '暂无事件',
         readingTrajectories: '正在读取轨迹库…', noTrajectories: '没有轨迹文件', libraryEmpty: '轨迹库为空',
         trajectoriesAvailable: '{count} 条轨迹可用', staticLibraryUnavailable: '无法读取已发布的轨迹库',
-        sourcePath: '{path}',
         eventReplenish: '补充', eventBuffer: '暂存', eventPack: '装箱', eventDecision: '决策', eventComplete: '完成', eventLoad: '加载',
         messageReplenish: '#{id} 从队尾进入可见传送带', messageBuffer: '#{id} → 缓冲槽 {slot}', messagePack: '#{id} → ({x}, {y}, {z})', messageDecision: 'step {step} 选择 #{id}',
-        messageComplete: '共播放 {count} 个决策步骤', messageLoad: '{label} · {dataType} · K{K} M{M} R{R} O{O}'
+        messageComplete: '共播放 {count} 个决策步骤', messageLoad: '第 {episode} 回合 · {dataType}',
+        trajectoryEpisode: '{dataType} · 第 {episode} 回合'
       }
     };
     let currentLanguage = 'en';
@@ -174,8 +176,8 @@
       'trajectory-select', 'refresh-btn', 'trajectory-source',
       'k-input', 'm-input', 'capacity-label', 'data-type-value', 'experiment-value',
       'resolution-value', 'orientation-value', 'episode-value', 'seed-value',
-      'language-select', 'speed-slider', 'speed-input', 'belt-toggle', 'labels-toggle', 'phase-badge', 'belt-badge',
-      'config-badge', 'util-value', 'packed-value',
+      'language-select', 'speed-slider', 'speed-input', 'belt-toggle', 'labels-toggle', 'belt-badge',
+      'util-value', 'packed-value',
       'buffer-value', 'step-value', 'buffer-list', 'queue-list', 'event-log', 'scene-host'
     ];
     const el = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
@@ -230,7 +232,7 @@
       phaseKey: 'waitingTrajectory',
       phaseParams: {},
       phaseError: false,
-      sourceStatus: { key: 'readingFolders', params: {} },
+      sourceStatus: { key: 'readingTrajectories', params: {} },
       library: [],
       ready: false
     };
@@ -358,7 +360,8 @@
 
     const scene = new THREE.Scene();
     scene.background = new THREE.Color(0x687580);
-    const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 80);
+    const sceneFov = 42;
+    const camera = new THREE.PerspectiveCamera(sceneFov, 1, 0.1, 80);
     camera.up.set(0, 0, 1);
     camera.position.set(8.8, -12.5, 8.6);
     const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: false });
@@ -933,7 +936,6 @@
 
     function renderPhase() {
       state.phase = translatedText(state.phaseKey, state.phaseParams);
-      el['phase-badge'].textContent = state.phase;
       el['status-text'].textContent = state.phase;
       el['status-dot'].className = 'status-dot' + (state.phaseError ? ' error' : state.busy ? ' busy' : '');
     }
@@ -985,12 +987,8 @@
       state.conveyor.forEach(id => state.byId.get(id).visual.position.copy(positions.get(id)));
       armTarget.copy(HOME);
       logEvent('eventLoad', 'messageLoad', {
-        label,
-        dataType: state.config.dataTypeName,
-        K: state.config.K,
-        M: state.config.M,
-        R: state.config.R,
-        O: state.config.O
+        episode: state.trace.episode,
+        dataType: state.config.dataTypeName
       });
       setPhase('traceLoaded');
       renderAll();
@@ -1028,8 +1026,8 @@
       const candidateSet = new Set(state.modelQueue);
       el['queue-list'].innerHTML = state.conveyor.map((id, index) => {
         const tag = index === 0 ? t('queueHead') : '+' + index;
-        const suffix = candidateSet.has(id) ? '' : ' · ' + t('waitingWindow');
-        return '<div class="queue-row"><span class="slot-key">' + tag + '</span>' + pkgInline(id).replace('</span></span>', suffix + '</span></span>') + '</div>';
+        const waiting = candidateSet.has(id) ? '' : '<span class="queue-state" title="' + escapeHtml(t('waitingWindowDetail')) + '">' + escapeHtml(t('waitingWindow')) + '</span>';
+        return '<div class="queue-row"><span class="slot-key">' + escapeHtml(tag) + '</span>' + pkgInline(id) + waiting + '</div>';
       }).join('');
     }
 
@@ -1053,7 +1051,6 @@
       el['orientation-value'].textContent = config ? String(config.O) : '—';
       el['episode-value'].textContent = state.trace ? String(state.trace.episode) : '—';
       el['seed-value'].textContent = state.trace ? String(state.trace.seed) : '—';
-      el['config-badge'].textContent = config ? 'K ' + config.K + ' · M ' + config.M + ' · R ' + config.R + ' · O ' + config.O : 'K — · M — · R — · O —';
       el['util-value'].textContent = state.utilization.toFixed(2) + '%';
       el['packed-value'].textContent = state.placements.length + ' / ' + finalCount;
       el['buffer-value'].textContent = state.buffer.filter(id => id != null).length + ' / ' + (config ? config.K - 1 : 0);
@@ -1085,8 +1082,8 @@
     }
 
     function optionLabel(item) {
-      const config = ['K' + (item.K == null ? '?' : item.K), 'M' + (item.M == null ? '?' : item.M), 'R' + (item.R == null ? '?' : item.R), 'O' + (item.O == null ? '?' : item.O)].join(' ');
-      return item.name + ' · ' + item.data_type + ' · ' + config;
+      const episode = item.name.match(/-ep(\d+)\.json$/i);
+      return episode ? t('trajectoryEpisode', { dataType: item.data_type.toUpperCase(), episode: Number(episode[1]) }) : item.name;
     }
 
     function setSourceStatus(key, params) {
@@ -1097,7 +1094,7 @@
     function renderSourceStatus() {
       const status = translatedText(state.sourceStatus.key, state.sourceStatus.params);
       el['trajectory-source'].textContent = status;
-      el['trajectory-source'].title = status;
+      el['trajectory-source'].title = state.sourceStatus.params.path || status;
     }
 
     function renderLibraryOptions(preferredId) {
@@ -1114,6 +1111,7 @@
         const option = document.createElement('option');
         option.value = item.id;
         option.textContent = optionLabel(item);
+        option.title = item.name;
         el['trajectory-select'].appendChild(option);
       });
       const selected = state.library.find(item => item.id === selectedId) || state.library[0];
@@ -1144,7 +1142,7 @@
       try {
         const trace = await fetchJson(item.url);
         loadTrace(trace, item.name, item.source);
-        setSourceStatus('sourcePath', { path: item.source + '/' + item.name });
+        setSourceStatus('trajectoriesAvailable', { count: state.library.length, path: item.source + '/' + item.name });
       } catch (error) {
         setPhase('loadFailed', { message: error.message }, true);
       }
@@ -1181,6 +1179,15 @@
 
     const speedSlider = el['speed-slider'];
     const speedInput = el['speed-input'];
+    const workspace = document.querySelector('.workspace');
+    const panelButtons = document.querySelectorAll('[data-panel-choice]');
+
+    panelButtons.forEach(button => {
+      button.addEventListener('click', function () {
+        workspace.dataset.panel = button.dataset.panelChoice;
+        panelButtons.forEach(choice => choice.setAttribute('aria-pressed', String(choice === button)));
+      });
+    });
 
     function setPlaybackSpeed(value) {
       // The range input clamps and rounds to its declared min, max, and step.
@@ -1236,6 +1243,9 @@
       if (rect.width < 2 || rect.height < 2) return;
       renderer.setSize(rect.width, rect.height, false);
       camera.aspect = rect.width / rect.height;
+      // Keep the full scene in view as the canvas becomes taller or narrower.
+      const halfFov = THREE.MathUtils.degToRad(sceneFov / 2);
+      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(halfFov) * Math.max(1, 1.15 / camera.aspect)));
       camera.updateProjectionMatrix();
     }
     const resizeObserver = new ResizeObserver(resize);
