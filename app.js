@@ -33,8 +33,6 @@
         animationSpeed: 'Animation speed',
         conveyorAnimation: 'Show conveyor stepping',
         packageLabels: 'Show package ID labels',
-        trajectory: 'Trajectory',
-        exportTrajectory: 'Export current trajectory',
         contact: 'Contact',
         sceneAria: 'Online 3D bin-packing replay',
         waitingTrajectory: 'Waiting for trajectory',
@@ -133,7 +131,7 @@
         trajectoryConfigAria: '轨迹与实验配置', trajectoryLibrary: '轨迹库', trajectoryFile: '轨迹文件', refresh: '刷新',
         environmentConfig: '环境配置', bufferConfigK: '缓冲配置 K', visibleQueueM: '可见队列 M', bufferCapacity: '缓冲实际容量：', bufferRule: '，且 M 必须大于 K。',
         dataType: '数据类型', experiment: '实验', resolutionR: '分辨率 R', orientationCountO: '旋转数 O', playbackSettings: '播放设置', language: '语言',
-        animationSpeed: '动画速度', conveyorAnimation: '显示传送带步进动画', packageLabels: '显示包裹顶部数字标签', trajectory: '轨迹', exportTrajectory: '导出当前轨迹', contact: '联系方式',
+        animationSpeed: '动画速度', conveyorAnimation: '显示传送带步进动画', packageLabels: '显示包裹顶部数字标签', contact: '联系方式',
         sceneAria: '在线三维装箱轨迹回放', waitingTrajectory: '等待轨迹', conveyorIdle: '传送带待机', conveyorMoving: '传送带步进',
         experimentStatus: '实验状态', packingStatus: '装箱状态', utilization: '空间利用率', packed: '已装箱', bufferUse: '缓冲占用', decisionStep: '决策步',
         bufferSlots: '缓冲槽', visibleQueue: '可见传送队列', eventStream: '事件流', integerMinimum: '{field} 必须是大于等于 {minimum} 的整数', vectorLength: '{field} 必须包含三个值',
@@ -176,7 +174,7 @@
       'trajectory-select', 'refresh-btn', 'trajectory-source',
       'k-input', 'm-input', 'capacity-label', 'data-type-value', 'experiment-value',
       'resolution-value', 'orientation-value', 'episode-value', 'seed-value',
-      'language-select', 'speed-select', 'belt-toggle', 'labels-toggle', 'export-btn', 'phase-badge', 'belt-badge',
+      'language-select', 'speed-select', 'belt-toggle', 'labels-toggle', 'phase-badge', 'belt-badge',
       'config-badge', 'util-value', 'packed-value',
       'buffer-value', 'step-value', 'buffer-list', 'queue-list', 'event-log', 'scene-host'
     ];
@@ -1065,7 +1063,6 @@
       el['pause-btn'].textContent = state.paused ? t('resume') : t('pause');
       el['step-btn'].disabled = !state.trace || state.busy || state.autoRunning || state.completed;
       el['reset-btn'].disabled = !state.trace || ((state.busy || state.autoRunning) && !state.paused);
-      el['export-btn'].disabled = !state.trace;
       el['refresh-btn'].disabled = state.busy || state.autoRunning;
       el['trajectory-select'].disabled = state.busy || state.autoRunning || !state.library.length;
       el['belt-badge'].textContent = state.beltMoving ? t('conveyorMoving') : t('conveyorIdle');
@@ -1175,34 +1172,6 @@
       }
     }
 
-    function exportTrace() {
-      if (!state.trace || !state.config) return;
-      const trace = JSON.parse(JSON.stringify(state.trace));
-      trace.data_type = state.config.dataType;
-      trace.data_type_name = state.config.dataTypeName;
-      trace.K = state.config.K;
-      trace.M = state.config.M;
-      trace.R = state.config.R;
-      trace.O = state.config.O;
-      trace.experiment = Object.assign({}, trace.experiment || {}, {
-        data_type: state.config.dataType,
-        data_type_name: state.config.dataTypeName,
-        K: state.config.K,
-        M: state.config.M,
-        R: state.config.R,
-        O: state.config.O,
-        buffer_capacity: state.config.K - 1,
-        visible_queue_length: state.config.M
-      });
-      const blob = new Blob([JSON.stringify(trace, null, 2) + '\n'], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const anchor = document.createElement('a');
-      anchor.href = url;
-      anchor.download = (state.traceLabel || 'trajectory').replace(/\.json$/i, '') + '-web.json';
-      anchor.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
-    }
-
     function resetReplay() {
       if (!state.trace || ((state.busy || state.autoRunning) && !state.paused)) return;
       loadTrace(JSON.parse(JSON.stringify(state.trace)), state.traceLabel, state.source);
@@ -1223,7 +1192,6 @@
       const item = state.library.find(entry => entry.id === this.value);
       if (item) loadLibraryItem(item);
     });
-    el['export-btn'].addEventListener('click', exportTrace);
     el['language-select'].addEventListener('change', function () {
       applyLanguage(this.value);
     });

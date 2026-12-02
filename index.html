@@ -154,7 +154,6 @@
     .config-facts div { min-width: 0; }
     .config-facts dt { color: var(--muted-foreground); margin-bottom: 2px; }
     .config-facts dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
-    .footer-actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .contact-details { display: grid; gap: 4px; font-style: normal; }
     .contact-details a { justify-self: start; color: var(--foreground); overflow-wrap: anywhere; }
 
@@ -235,7 +234,7 @@
   </style>
   <script defer src="./vendor/three.js"></script>
   <script defer src="./vendor/OrbitControls.js"></script>
-  <script defer src="./app.js?v=ui-4"></script>
+  <script defer src="./app.js?v=ui-5"></script>
 </head>
 <body>
   <div class="app-shell" id="bpp-app">
@@ -317,13 +316,6 @@
               <input class="form-check-input" id="labels-toggle" type="checkbox" checked>
               <span data-i18n="packageLabels">Show package ID labels</span>
             </label>
-          </div>
-        </section>
-
-        <section class="panel-section">
-          <h2 data-i18n="trajectory">Trajectory</h2>
-          <div class="footer-actions">
-            <button class="btn" id="export-btn" type="button" disabled data-i18n="exportTrajectory">Export current trajectory</button>
           </div>
         </section>
 
