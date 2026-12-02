@@ -28,9 +28,9 @@
     <h2>Reading the trajectory settings</h2>
     <p>The library contains 30 recorded trajectories, with 10 each from the SF, JD, and Random data groups. Every replay uses a 30 × 30 × 30 voxel container (R = 30) and six allowed orientation codes (O = 6).</p>
     <ul>
-      <li><strong>Candidate window (K = 5).</strong> Up to five boxes are eligible for the next packing decision, including boxes on the conveyor and in the buffer.</li>
+      <li><strong>Algorithm candidate window (K = 5).</strong> At each decision step, the packing algorithm can consider up to five candidate boxes from the conveyor and buffer.</li>
       <li><strong>Buffer slots (4).</strong> Four staging positions in the simulated scene let earlier arrivals wait while a later box is packed.</li>
-      <li><strong>Visible conveyor queue (M = 8).</strong> The viewer can show up to eight incoming boxes on the conveyor. Boxes outside the candidate window wait until they become eligible.</li>
+      <li><strong>Conveyor display limit (M = 8).</strong> M is a rendering parameter for the replay. The 3D view can show up to eight boxes on the conveyor at once.</li>
     </ul>
 
     <h2>Worked example from SF episode 451</h2>
