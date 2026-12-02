@@ -3,6 +3,8 @@
 A static GitHub Pages site for replaying online 3D bin packing trajectories in a
 browser with WebGL enabled.
 
+[Open Online 3D-BPP Lab](https://catooth.github.io/sar-3dbp/)
+
 ## Deploy to GitHub Pages
 
 1. Push the project files to the `main` branch of your GitHub repository.
