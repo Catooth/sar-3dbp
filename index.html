@@ -22,7 +22,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Online 3D-BPP Lab",
+    "name": "Buffered Online 3D Bin Packing Demo",
     "url": "https://catooth.github.io/sar-3dbp/",
     "description": "Replay 30 buffered online 3D bin packing trajectories. See how box selection and 3D placement affect space utilization in mixed-case palletizing research.",
     "applicationCategory": "EducationalApplication",
@@ -95,6 +95,7 @@
     .brand-mark {
       width: 28px;
       height: 28px;
+      flex: 0 0 28px;
       display: grid;
       place-items: center;
       border-radius: 4px;
@@ -102,7 +103,7 @@
       background: var(--primary);
       font-weight: 500;
     }
-    .brand-name { margin: 0; font-size: 1rem; font-weight: 500; white-space: nowrap; }
+    .brand-name { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.2; }
     .status-line { display: flex; align-items: center; gap: 8px; min-width: 0; color: var(--muted-foreground); }
     .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--viz-series-1); flex: 0 0 auto; }
     .status-dot.busy { background: var(--viz-series-2); }
@@ -154,8 +155,6 @@
     .config-facts div { min-width: 0; }
     .config-facts dt { color: var(--muted-foreground); margin-bottom: 2px; }
     .config-facts dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
-    .contact-details { display: grid; gap: 4px; font-style: normal; }
-    .contact-details a { justify-self: start; color: var(--foreground); overflow-wrap: anywhere; }
 
     .scene-panel { position: relative; min-width: 0; min-height: 620px; overflow: hidden; background: #687580; }
     #scene-host { position: absolute; inset: 0; }
@@ -234,7 +233,7 @@
   </style>
   <script defer src="./vendor/three.js"></script>
   <script defer src="./vendor/OrbitControls.js"></script>
-  <script defer src="./app.js?v=ui-5"></script>
+  <script defer src="./app.js?v=ui-6"></script>
 </head>
 <body>
   <div class="app-shell" id="bpp-app">
@@ -242,7 +241,7 @@
       <div class="topbar-leading">
         <div class="brand">
           <div class="brand-mark" aria-hidden="true">3D</div>
-          <h1 class="brand-name">Online 3D-BPP Lab</h1>
+          <h1 class="brand-name" lang="en">Buffered Online 3D Bin Packing Demo</h1>
         </div>
         <label class="sr-only" for="language-select" data-i18n="language">Language</label>
         <select class="form-select topbar-language" id="language-select" aria-label="Language" data-i18n-aria-label="language">
@@ -319,13 +318,7 @@
           </div>
         </section>
 
-        <section class="panel-section">
-          <h2 data-i18n="contact">Contact</h2>
-          <address class="contact-details">
-            <span>Xinpeng Lei</span>
-            <a href="mailto:lxeexp@gmail.com">lxeexp@gmail.com</a>
-          </address>
-        </section>
+        <footer class="text-small text-muted">© 2026 Xinpeng Lei</footer>
       </aside>
 
       <section class="scene-panel" aria-label="Online 3D bin-packing replay" data-i18n-aria-label="sceneAria">
