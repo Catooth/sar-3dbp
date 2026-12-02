@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online 3D-BPP Lab</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f4f6f7;
+      --foreground: #172024;
+      --card: #ffffff;
+      --card-foreground: #172024;
+      --primary: #1f292e;
+      --primary-foreground: #ffffff;
+      --secondary: #e7ecee;
+      --secondary-foreground: #172024;
+      --muted: #edf1f2;
+      --muted-foreground: #5f6b70;
+      --accent: #dce9e4;
+      --accent-foreground: #183a2e;
+      --destructive: #b3261e;
+      --border: #cfd7da;
+      --input: #bfc9cd;
+      --ring: #287a61;
+      --viz-series-1: #2f8065;
+      --viz-series-2: #e4a82f;
+      --font-size-base: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: var(--background); color: var(--foreground); }
+    body {
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: var(--font-size-base);
+      letter-spacing: 0;
+    }
+    button, input, select { font: inherit; letter-spacing: 0; }
+    button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid var(--ring);
+      outline-offset: 2px;
+    }
+    button:disabled { cursor: not-allowed; opacity: .45; }
+    h2, p { margin-top: 0; }
+    h2 { margin-bottom: 14px; font-size: 1rem; font-weight: 500; }
+
+    .app-shell { min-height: 100vh; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+    .topbar {
+      min-height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+    .topbar-leading { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .topbar-language {
+      width: 68px;
+      min-width: 68px;
+      max-width: 68px;
+      min-height: 30px;
+      flex: 0 0 68px;
+      padding: 4px 22px 4px 7px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 4px;
+      color: var(--primary-foreground);
+      background: var(--primary);
+      font-weight: 500;
+    }
+    .brand-name { font-weight: 500; white-space: nowrap; }
+    .status-line { display: flex; align-items: center; gap: 8px; min-width: 0; color: var(--muted-foreground); }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--viz-series-1); flex: 0 0 auto; }
+    .status-dot.busy { background: var(--viz-series-2); }
+    .status-dot.error { background: var(--destructive); }
+    .status-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
+
+    .btn {
+      min-height: 34px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: var(--card);
+      color: var(--card-foreground);
+      padding: 7px 11px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn:hover:not(:disabled) { background: var(--muted); }
+    .btn-primary { border-color: var(--primary); background: var(--primary); color: var(--primary-foreground); }
+    .btn-primary:hover:not(:disabled) { background: #334147; }
+    .btn-ghost { background: transparent; }
+
+    .workspace { min-height: 0; display: grid; grid-template-columns: 286px minmax(0, 1fr) 292px; }
+    .side-panel { min-width: 0; overflow-y: auto; padding: 16px; background: var(--card); }
+    .side-panel.left { border-right: 1px solid var(--border); }
+    .side-panel.right { border-left: 1px solid var(--border); }
+    .panel-section { padding: 0 0 18px; margin: 0 0 18px; border-bottom: 1px solid var(--border); }
+    .panel-section:last-child { border-bottom: 0; margin-bottom: 0; }
+
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
+    .form-label { display: grid; gap: 6px; color: var(--muted-foreground); }
+    .form-control, .form-select {
+      width: 100%;
+      min-height: 34px;
+      border: 1px solid var(--input);
+      border-radius: 4px;
+      background: var(--card);
+      color: var(--foreground);
+      padding: 6px 8px;
+    }
+    .form-control[readonly] { background: var(--muted); }
+    .form-control[type="file"] { padding: 5px 7px; }
+    .form-check { display: flex; align-items: center; gap: 8px; color: var(--foreground); }
+    .form-check-input { width: 16px; height: 16px; accent-color: var(--viz-series-1); }
+    .switch-stack, .source-stack { display: grid; gap: 10px; }
+    .source-actions { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 7px; }
+    .field-note { margin-top: 8px; color: var(--muted-foreground); }
+    .source-state { min-height: 18px; margin: 0; overflow-wrap: anywhere; }
+    .config-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 12px; margin: 14px 0 0; }
+    .config-facts div { min-width: 0; }
+    .config-facts dt { color: var(--muted-foreground); margin-bottom: 2px; }
+    .config-facts dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+    .footer-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .scene-panel { position: relative; min-width: 0; min-height: 620px; overflow: hidden; background: #687580; }
+    #scene-host { position: absolute; inset: 0; }
+    #scene-host canvas { display: block; width: 100%; height: 100%; }
+    .scene-hud {
+      position: absolute;
+      left: 14px;
+      top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      pointer-events: none;
+    }
+    .viz-badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      background: rgba(255,255,255,.9);
+      border: 1px solid rgba(151,165,171,.65);
+      color: var(--foreground);
+      backdrop-filter: blur(5px);
+    }
+    .metric-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .card { border: 1px solid var(--border); border-radius: 5px; background: var(--card); color: var(--card-foreground); padding: 10px; }
+    .viz-stat-label { color: var(--muted-foreground); margin-bottom: 4px; }
+    .viz-stat-value { font-size: 1.3rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+    .slot-list, .queue-list { display: grid; gap: 6px; }
+    .slot-row, .queue-row {
+      min-height: 34px;
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .slot-row:last-child, .queue-row:last-child { border-bottom: 0; }
+    .slot-key { color: var(--muted-foreground); }
+    .pkg-inline { display: flex; align-items: center; gap: 7px; min-width: 0; }
+    .tiny-swatch { width: 10px; height: 10px; border-radius: 2px; background: var(--pkg-color); flex: 0 0 auto; }
+    .pkg-inline span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .empty { color: var(--muted-foreground); }
+    .event-log { display: grid; max-height: 260px; overflow-y: auto; }
+    .event-row { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--border); }
+    .event-row:last-child { border-bottom: 0; }
+    .event-seq { color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+    .event-copy { min-width: 0; overflow-wrap: anywhere; }
+    .text-small { font-size: .82rem; }
+    .text-muted { color: var(--muted-foreground); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    @media (max-width: 1050px) {
+      .workspace { grid-template-columns: 248px minmax(0, 1fr); }
+      .side-panel.right { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+      .side-panel.right .panel-section { border-bottom: 0; margin: 0; padding: 0; }
+    }
+    @media (max-width: 760px) {
+      .app-shell { display: block; }
+      .topbar { align-items: flex-start; flex-direction: column; }
+      .toolbar { width: 100%; justify-content: flex-start; }
+      .workspace { display: flex; flex-direction: column; }
+      .side-panel { overflow: visible; }
+      .side-panel.left { border-right: 0; border-bottom: 1px solid var(--border); }
+      .scene-panel { min-height: 590px; height: 72vh; order: 2; }
+      .side-panel.right { order: 3; display: block; border-top: 1px solid var(--border); }
+      .side-panel.right .panel-section { border-bottom: 1px solid var(--border); margin-bottom: 18px; padding-bottom: 18px; }
+      .status-line { width: 100%; }
+    }
+    @media (max-width: 420px) {
+      .topbar, .side-panel { padding-left: 12px; padding-right: 12px; }
+      .topbar-leading { width: 100%; }
+      .toolbar .btn { flex: 1 1 auto; }
+      .scene-panel { min-height: 560px; }
+    }
+  </style>
+  <script defer src="./vendor/three.js"></script>
+  <script defer src="./vendor/OrbitControls.js"></script>
+  <script defer src="./app.js?v=ui-1"></script>
+</head>
+<body>
+  <div class="app-shell" id="bpp-app">
+    <header class="topbar">
+      <div class="topbar-leading">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">3D</div>
+          <div class="brand-name">Online 3D-BPP Lab</div>
+        </div>
+        <label class="sr-only" for="language-select" data-i18n="language">Language</label>
+        <select class="form-select topbar-language" id="language-select" aria-label="Language" data-i18n-aria-label="language">
+          <option value="en" selected>EN</option>
+          <option value="zh">中文</option>
+        </select>
+      </div>
+      <div class="status-line" role="status" aria-live="polite">
+        <span class="status-dot" id="status-dot"></span>
+        <span class="status-text" id="status-text" data-i18n="loadingTrajectories">Loading trajectories</span>
+      </div>
+      <div class="toolbar" aria-label="Replay controls" data-i18n-aria-label="replayControls">
+        <button class="btn btn-primary" id="run-btn" type="button" disabled data-i18n="play">Play</button>
+        <button class="btn" id="pause-btn" type="button" disabled data-i18n="pause">Pause</button>
+        <button class="btn" id="step-btn" type="button" disabled data-i18n="stepDecision">Step</button>
+        <button class="btn btn-ghost" id="reset-btn" type="button" disabled data-i18n="reset">Reset</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <aside class="side-panel left" aria-label="Trajectory and experiment configuration" data-i18n-aria-label="trajectoryConfigAria">
+        <section class="panel-section">
+          <h2 data-i18n="trajectoryLibrary">Trajectory library</h2>
+          <div class="source-stack">
+            <div class="source-actions">
+              <label class="sr-only" for="trajectory-select" data-i18n="trajectoryFile">Trajectory file</label>
+              <select class="form-select" id="trajectory-select" aria-label="Trajectory file" data-i18n-aria-label="trajectoryFile"></select>
+              <button class="btn" id="refresh-btn" type="button" data-i18n="refresh">Refresh</button>
+            </div>
+            <label class="form-label" for="trajectory-upload"><span data-i18n="uploadTrajectory">Import trajectory</span>
+              <input class="form-control" id="trajectory-upload" type="file" accept="application/json,.json">
+            </label>
+            <p class="source-state text-small text-muted" id="trajectory-source">Reading histories...</p>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 data-i18n="environmentConfig">Environment</h2>
+          <div class="form-grid">
+            <label class="form-label"><span data-i18n="bufferConfigK">Buffer window K</span>
+              <input class="form-control" id="k-input" type="number" min="1" readonly>
+            </label>
+            <label class="form-label"><span data-i18n="visibleQueueM">Visible queue M</span>
+              <input class="form-control" id="m-input" type="number" min="2" readonly>
+            </label>
+          </div>
+          <p class="field-note text-small"><span data-i18n="bufferCapacity">Buffer capacity:</span> <span id="capacity-label">—</span><span data-i18n="bufferRule">. M must be greater than K.</span></p>
+          <dl class="config-facts text-small">
+            <div><dt data-i18n="dataType">Data type</dt><dd id="data-type-value">—</dd></div>
+            <div><dt data-i18n="experiment">Experiment</dt><dd id="experiment-value">—</dd></div>
+            <div><dt data-i18n="resolutionR">Resolution R</dt><dd id="resolution-value">—</dd></div>
+            <div><dt data-i18n="orientationCountO">Orientations O</dt><dd id="orientation-value">—</dd></div>
+            <div><dt>Episode</dt><dd id="episode-value">—</dd></div>
+            <div><dt>Seed</dt><dd id="seed-value">—</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel-section">
+          <h2 data-i18n="playbackSettings">Playback</h2>
+          <div class="switch-stack">
+            <label class="form-label"><span data-i18n="animationSpeed">Animation speed</span>
+              <select class="form-select" id="speed-select">
+                <option value="0.7">0.7×</option>
+                <option value="1" selected>1.0×</option>
+                <option value="1.5">1.5×</option>
+                <option value="2.2">2.2×</option>
+              </select>
+            </label>
+            <label class="form-check">
+              <input class="form-check-input" id="belt-toggle" type="checkbox" checked>
+              <span data-i18n="conveyorAnimation">Show conveyor stepping</span>
+            </label>
+            <label class="form-check">
+              <input class="form-check-input" id="labels-toggle" type="checkbox" checked>
+              <span data-i18n="packageLabels">Show package ID labels</span>
+            </label>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 data-i18n="trajectory">Trajectory</h2>
+          <div class="footer-actions">
+            <button class="btn" id="export-btn" type="button" disabled data-i18n="exportTrajectory">Export current trajectory</button>
+          </div>
+        </section>
+      </aside>
+
+      <section class="scene-panel" aria-label="Online 3D bin-packing replay" data-i18n-aria-label="sceneAria">
+        <div id="scene-host"></div>
+        <div class="scene-hud" aria-hidden="true">
+          <span class="viz-badge" id="phase-badge">Waiting for trajectory</span>
+          <span class="viz-badge" id="belt-badge">Conveyor idle</span>
+          <span class="viz-badge" id="config-badge">K — · M — · R — · O —</span>
+        </div>
+      </section>
+
+      <aside class="side-panel right" aria-label="Experiment status" data-i18n-aria-label="experimentStatus">
+        <section class="panel-section">
+          <h2 data-i18n="packingStatus">Packing status</h2>
+          <div class="metric-grid">
+            <div class="card">
+              <div class="viz-stat-label" data-i18n="utilization">Space utilization</div>
+              <div class="viz-stat-value" id="util-value">0.00%</div>
+            </div>
+            <div class="card">
+              <div class="viz-stat-label" data-i18n="packed">Packed</div>
+              <div class="viz-stat-value" id="packed-value">0 / 0</div>
+            </div>
+            <div class="card">
+              <div class="viz-stat-label" data-i18n="bufferUse">Buffer use</div>
+              <div class="viz-stat-value" id="buffer-value">0 / 0</div>
+            </div>
+            <div class="card">
+              <div class="viz-stat-label" data-i18n="decisionStep">Decision step</div>
+              <div class="viz-stat-value" id="step-value">0 / 0</div>
+            </div>
+          </div>
+        </section>
+        <section class="panel-section">
+          <h2 data-i18n="bufferSlots">Buffer slots</h2>
+          <div class="slot-list" id="buffer-list"></div>
+        </section>
+        <section class="panel-section">
+          <h2 data-i18n="visibleQueue">Visible conveyor queue</h2>
+          <div class="queue-list" id="queue-list"></div>
+        </section>
+        <section class="panel-section">
+          <h2 data-i18n="eventStream">Event stream</h2>
+          <div class="event-log text-small" id="event-log"></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>

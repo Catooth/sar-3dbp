@@ -1,0 +1,5679 @@
+{
+  "schema": "online-3dbpp-replay.v1",
+  "episode": 634,
+  "seed": 20261357,
+  "data_type": "random",
+  "data_type_name": "random",
+  "K": 5,
+  "M": 8,
+  "R": 30,
+  "O": 6,
+  "experiment": {
+    "name": "110-random-res30-k5-o6-ev_20260618_004134",
+    "data_type": "random",
+    "data_type_name": "random",
+    "K": 5,
+    "M": 8,
+    "R": 30,
+    "O": 6,
+    "buffer_capacity": 4,
+    "visible_queue_length": 8,
+    "candidate_strategy": "ev"
+  },
+  "candidate_k": 5,
+  "allowed_rotations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "coordinate_system": {
+    "origin": "container-left-front-bottom",
+    "axis_order": [
+      "x",
+      "y",
+      "z"
+    ],
+    "position_semantics": "box-min-corner",
+    "position_unit": "voxel",
+    "world_unit": "meter"
+  },
+  "container": {
+    "size_vox": [
+      30,
+      30,
+      30
+    ]
+  },
+  "packages": [
+    {
+      "id": 0,
+      "arrival_index": 0,
+      "base_size_model": [
+        1.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 20.0,
+      "color": "#00CDE8"
+    },
+    {
+      "id": 1,
+      "arrival_index": 1,
+      "base_size_model": [
+        1.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 20.0,
+      "color": "#FFC739"
+    },
+    {
+      "id": 2,
+      "arrival_index": 2,
+      "base_size_model": [
+        2.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 40.0,
+      "color": "#9DEAF6"
+    },
+    {
+      "id": 3,
+      "arrival_index": 3,
+      "base_size_model": [
+        1.0,
+        5.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        15,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 25.0,
+      "color": "#B3E03A"
+    },
+    {
+      "id": 4,
+      "arrival_index": 4,
+      "base_size_model": [
+        4.0,
+        5.0,
+        5.0
+      ],
+      "base_size_vox": [
+        12,
+        15,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 100.0,
+      "color": "#A392E8"
+    },
+    {
+      "id": 5,
+      "arrival_index": 5,
+      "base_size_model": [
+        3.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        9,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 36.0,
+      "color": "#FC8D62"
+    },
+    {
+      "id": 6,
+      "arrival_index": 6,
+      "base_size_model": [
+        2.0,
+        4.0,
+        4.0
+      ],
+      "base_size_vox": [
+        6,
+        12,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 32.0,
+      "color": "#E78AC3"
+    },
+    {
+      "id": 7,
+      "arrival_index": 7,
+      "base_size_model": [
+        2.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 40.0,
+      "color": "#00CDE8"
+    },
+    {
+      "id": 8,
+      "arrival_index": 8,
+      "base_size_model": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 30.0,
+      "color": "#FFC739"
+    },
+    {
+      "id": 9,
+      "arrival_index": 9,
+      "base_size_model": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 30.0,
+      "color": "#9DEAF6"
+    },
+    {
+      "id": 10,
+      "arrival_index": 10,
+      "base_size_model": [
+        1.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 12.0,
+      "color": "#B3E03A"
+    },
+    {
+      "id": 11,
+      "arrival_index": 11,
+      "base_size_model": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 8.0,
+      "color": "#A392E8"
+    },
+    {
+      "id": 12,
+      "arrival_index": 12,
+      "base_size_model": [
+        1.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 20.0,
+      "color": "#FC8D62"
+    },
+    {
+      "id": 13,
+      "arrival_index": 13,
+      "base_size_model": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "base_size_vox": [
+        15,
+        15,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 125.0,
+      "color": "#E78AC3"
+    },
+    {
+      "id": 14,
+      "arrival_index": 14,
+      "base_size_model": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 30.0,
+      "color": "#00CDE8"
+    },
+    {
+      "id": 15,
+      "arrival_index": 15,
+      "base_size_model": [
+        1.0,
+        1.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        3,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 4.0,
+      "color": "#FFC739"
+    },
+    {
+      "id": 16,
+      "arrival_index": 16,
+      "base_size_model": [
+        3.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        9,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 36.0,
+      "color": "#9DEAF6"
+    },
+    {
+      "id": 17,
+      "arrival_index": 17,
+      "base_size_model": [
+        2.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 40.0,
+      "color": "#B3E03A"
+    },
+    {
+      "id": 18,
+      "arrival_index": 18,
+      "base_size_model": [
+        2.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 24.0,
+      "color": "#A392E8"
+    },
+    {
+      "id": 19,
+      "arrival_index": 19,
+      "base_size_model": [
+        1.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 12.0,
+      "color": "#FC8D62"
+    },
+    {
+      "id": 20,
+      "arrival_index": 20,
+      "base_size_model": [
+        1.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 12.0,
+      "color": "#E78AC3"
+    },
+    {
+      "id": 21,
+      "arrival_index": 21,
+      "base_size_model": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "base_size_vox": [
+        3,
+        3,
+        6
+      ],
+      "density": 0.037037037037037035,
+      "mass": 2.0,
+      "color": "#00CDE8"
+    },
+    {
+      "id": 22,
+      "arrival_index": 22,
+      "base_size_model": [
+        2.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 24.0,
+      "color": "#FFC739"
+    },
+    {
+      "id": 23,
+      "arrival_index": 23,
+      "base_size_model": [
+        1.0,
+        2.0,
+        2.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        6
+      ],
+      "density": 0.037037037037037035,
+      "mass": 4.0,
+      "color": "#9DEAF6"
+    },
+    {
+      "id": 24,
+      "arrival_index": 24,
+      "base_size_model": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 30.0,
+      "color": "#B3E03A"
+    },
+    {
+      "id": 25,
+      "arrival_index": 25,
+      "base_size_model": [
+        2.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 40.0,
+      "color": "#A392E8"
+    },
+    {
+      "id": 26,
+      "arrival_index": 26,
+      "base_size_model": [
+        1.0,
+        3.0,
+        3.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        9
+      ],
+      "density": 0.037037037037037035,
+      "mass": 9.0,
+      "color": "#FC8D62"
+    },
+    {
+      "id": 27,
+      "arrival_index": 27,
+      "base_size_model": [
+        1.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 20.0,
+      "color": "#E78AC3"
+    },
+    {
+      "id": 28,
+      "arrival_index": 28,
+      "base_size_model": [
+        1.0,
+        3.0,
+        3.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        9
+      ],
+      "density": 0.037037037037037035,
+      "mass": 9.0,
+      "color": "#00CDE8"
+    },
+    {
+      "id": 29,
+      "arrival_index": 29,
+      "base_size_model": [
+        1.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 12.0,
+      "color": "#FFC739"
+    },
+    {
+      "id": 30,
+      "arrival_index": 30,
+      "base_size_model": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 8.0,
+      "color": "#9DEAF6"
+    },
+    {
+      "id": 31,
+      "arrival_index": 31,
+      "base_size_model": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 8.0,
+      "color": "#B3E03A"
+    },
+    {
+      "id": 32,
+      "arrival_index": 32,
+      "base_size_model": [
+        1.0,
+        4.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        12,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 20.0,
+      "color": "#A392E8"
+    },
+    {
+      "id": 33,
+      "arrival_index": 33,
+      "base_size_model": [
+        2.0,
+        2.0,
+        4.0
+      ],
+      "base_size_vox": [
+        6,
+        6,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 16.0,
+      "color": "#FC8D62"
+    },
+    {
+      "id": 34,
+      "arrival_index": 34,
+      "base_size_model": [
+        1.0,
+        2.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 10.0,
+      "color": "#E78AC3"
+    },
+    {
+      "id": 35,
+      "arrival_index": 35,
+      "base_size_model": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "base_size_vox": [
+        6,
+        6,
+        9
+      ],
+      "density": 0.037037037037037035,
+      "mass": 12.0,
+      "color": "#00CDE8"
+    },
+    {
+      "id": 36,
+      "arrival_index": 36,
+      "base_size_model": [
+        1.0,
+        3.0,
+        3.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        9
+      ],
+      "density": 0.037037037037037035,
+      "mass": 9.0,
+      "color": "#FFC739"
+    },
+    {
+      "id": 37,
+      "arrival_index": 37,
+      "base_size_model": [
+        1.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 12.0,
+      "color": "#9DEAF6"
+    },
+    {
+      "id": 38,
+      "arrival_index": 38,
+      "base_size_model": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 30.0,
+      "color": "#B3E03A"
+    },
+    {
+      "id": 39,
+      "arrival_index": 39,
+      "base_size_model": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        9
+      ],
+      "density": 0.037037037037037035,
+      "mass": 6.0,
+      "color": "#A392E8"
+    },
+    {
+      "id": 40,
+      "arrival_index": 40,
+      "base_size_model": [
+        3.0,
+        5.0,
+        5.0
+      ],
+      "base_size_vox": [
+        9,
+        15,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 75.0,
+      "color": "#FC8D62"
+    },
+    {
+      "id": 41,
+      "arrival_index": 41,
+      "base_size_model": [
+        1.0,
+        4.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        12,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 16.0,
+      "color": "#E78AC3"
+    },
+    {
+      "id": 42,
+      "arrival_index": 42,
+      "base_size_model": [
+        2.0,
+        3.0,
+        4.0
+      ],
+      "base_size_vox": [
+        6,
+        9,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 24.0,
+      "color": "#00CDE8"
+    },
+    {
+      "id": 43,
+      "arrival_index": 43,
+      "base_size_model": [
+        1.0,
+        3.0,
+        5.0
+      ],
+      "base_size_vox": [
+        3,
+        9,
+        15
+      ],
+      "density": 0.037037037037037035,
+      "mass": 15.0,
+      "color": "#FFC739"
+    },
+    {
+      "id": 44,
+      "arrival_index": 44,
+      "base_size_model": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 8.0,
+      "color": "#9DEAF6"
+    },
+    {
+      "id": 45,
+      "arrival_index": 45,
+      "base_size_model": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "base_size_vox": [
+        3,
+        6,
+        12
+      ],
+      "density": 0.037037037037037035,
+      "mass": 8.0,
+      "color": "#B3E03A"
+    }
+  ],
+  "initial_window": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "before_space_util": 0.0,
+      "after_space_util": 10.0,
+      "window_before": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "buffer_before": [],
+      "visible_queue_before": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 4,
+      "placement": {
+        "package_id": 4,
+        "pos_vox": [
+          18,
+          0,
+          0
+        ],
+        "size_vox": [
+          12,
+          15,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 0,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 0
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 1,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 1
+          }
+        },
+        {
+          "order": 2,
+          "package_id": 2,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 2
+          }
+        },
+        {
+          "order": 3,
+          "package_id": 3,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 3
+          }
+        },
+        {
+          "order": 4,
+          "package_id": 4,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              18,
+              0,
+              0
+            ],
+            "size_vox": [
+              12,
+              15,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        5
+      ],
+      "window_after": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 2,
+          "slot": 2
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        5
+      ]
+    },
+    {
+      "step": 1,
+      "before_space_util": 10.0,
+      "after_space_util": 13.600000000000001,
+      "window_before": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 2,
+          "slot": 2
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        5
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 5,
+      "placement": {
+        "package_id": 5,
+        "pos_vox": [
+          21,
+          21,
+          0
+        ],
+        "size_vox": [
+          9,
+          9,
+          12
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 5,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              21,
+              21,
+              0
+            ],
+            "size_vox": [
+              9,
+              9,
+              12
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        6
+      ],
+      "window_after": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 2,
+          "slot": 2
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        6
+      ]
+    },
+    {
+      "step": 2,
+      "before_space_util": 13.600000000000001,
+      "after_space_util": 17.599999999999998,
+      "window_before": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 2,
+          "slot": 2
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        6
+      ],
+      "selected_candidate_index": 2,
+      "selected_package_id": 2,
+      "placement": {
+        "package_id": 2,
+        "pos_vox": [
+          18,
+          15,
+          0
+        ],
+        "size_vox": [
+          12,
+          6,
+          15
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 2,
+          "source": {
+            "kind": "buffer",
+            "slot": 2
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              18,
+              15,
+              0
+            ],
+            "size_vox": [
+              12,
+              6,
+              15
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        7
+      ],
+      "window_after": [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        6,
+        7
+      ]
+    },
+    {
+      "step": 3,
+      "before_space_util": 17.599999999999998,
+      "after_space_util": 21.6,
+      "window_before": [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        6,
+        7
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 7,
+      "placement": {
+        "package_id": 7,
+        "pos_vox": [
+          12,
+          0,
+          0
+        ],
+        "size_vox": [
+          6,
+          12,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 6,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 2
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 7,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              12,
+              0,
+              0
+            ],
+            "size_vox": [
+              6,
+              12,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        8
+      ],
+      "window_after": [
+        0,
+        1,
+        3,
+        6,
+        8
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        },
+        {
+          "package_id": 6,
+          "slot": 2
+        }
+      ],
+      "visible_queue_after": [
+        8
+      ]
+    },
+    {
+      "step": 4,
+      "before_space_util": 21.6,
+      "after_space_util": 24.6,
+      "window_before": [
+        0,
+        1,
+        3,
+        6,
+        8
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        },
+        {
+          "package_id": 6,
+          "slot": 2
+        }
+      ],
+      "visible_queue_before": [
+        8
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 8,
+      "placement": {
+        "package_id": 8,
+        "pos_vox": [
+          15,
+          21,
+          0
+        ],
+        "size_vox": [
+          6,
+          9,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 8,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              15,
+              21,
+              0
+            ],
+            "size_vox": [
+              6,
+              9,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        9
+      ],
+      "window_after": [
+        0,
+        1,
+        3,
+        6,
+        9
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        },
+        {
+          "package_id": 6,
+          "slot": 2
+        }
+      ],
+      "visible_queue_after": [
+        9
+      ]
+    },
+    {
+      "step": 5,
+      "before_space_util": 24.6,
+      "after_space_util": 27.6,
+      "window_before": [
+        0,
+        1,
+        3,
+        6,
+        9
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        },
+        {
+          "package_id": 6,
+          "slot": 2
+        }
+      ],
+      "visible_queue_before": [
+        9
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 9,
+      "placement": {
+        "package_id": 9,
+        "pos_vox": [
+          12,
+          12,
+          0
+        ],
+        "size_vox": [
+          6,
+          9,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 9,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              12,
+              12,
+              0
+            ],
+            "size_vox": [
+              6,
+              9,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        10
+      ],
+      "window_after": [
+        0,
+        1,
+        3,
+        6,
+        10
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        },
+        {
+          "package_id": 6,
+          "slot": 2
+        }
+      ],
+      "visible_queue_after": [
+        10
+      ]
+    },
+    {
+      "step": 6,
+      "before_space_util": 27.6,
+      "after_space_util": 30.8,
+      "window_before": [
+        0,
+        1,
+        3,
+        6,
+        10
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        },
+        {
+          "package_id": 6,
+          "slot": 2
+        }
+      ],
+      "visible_queue_before": [
+        10
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 6,
+      "placement": {
+        "package_id": 6,
+        "pos_vox": [
+          0,
+          0,
+          0
+        ],
+        "size_vox": [
+          12,
+          6,
+          12
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 6,
+          "source": {
+            "kind": "buffer",
+            "slot": 2
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              0,
+              0
+            ],
+            "size_vox": [
+              12,
+              6,
+              12
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        11
+      ],
+      "window_after": [
+        0,
+        1,
+        3,
+        10,
+        11
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        10,
+        11
+      ]
+    },
+    {
+      "step": 7,
+      "before_space_util": 30.8,
+      "after_space_util": 33.300000000000004,
+      "window_before": [
+        0,
+        1,
+        3,
+        10,
+        11
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 3,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        10,
+        11
+      ],
+      "selected_candidate_index": 2,
+      "selected_package_id": 3,
+      "placement": {
+        "package_id": 3,
+        "pos_vox": [
+          9,
+          6,
+          0
+        ],
+        "size_vox": [
+          3,
+          15,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 3,
+          "source": {
+            "kind": "buffer",
+            "slot": 3
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              9,
+              6,
+              0
+            ],
+            "size_vox": [
+              3,
+              15,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        12
+      ],
+      "window_after": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "step": 8,
+      "before_space_util": 33.300000000000004,
+      "after_space_util": 35.3,
+      "window_before": [
+        0,
+        1,
+        10,
+        11,
+        12
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        10,
+        11,
+        12
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 12,
+      "placement": {
+        "package_id": 12,
+        "pos_vox": [
+          6,
+          6,
+          0
+        ],
+        "size_vox": [
+          3,
+          12,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 10,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 2
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 11,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 3
+          }
+        },
+        {
+          "order": 2,
+          "package_id": 12,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              6,
+              6,
+              0
+            ],
+            "size_vox": [
+              3,
+              12,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        13
+      ],
+      "window_after": [
+        0,
+        1,
+        10,
+        11,
+        13
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        13
+      ]
+    },
+    {
+      "step": 9,
+      "before_space_util": 35.3,
+      "after_space_util": 47.8,
+      "window_before": [
+        0,
+        1,
+        10,
+        11,
+        13
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        13
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 13,
+      "placement": {
+        "package_id": 13,
+        "pos_vox": [
+          15,
+          0,
+          15
+        ],
+        "size_vox": [
+          15,
+          15,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 13,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              15,
+              0,
+              15
+            ],
+            "size_vox": [
+              15,
+              15,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        14
+      ],
+      "window_after": [
+        0,
+        1,
+        10,
+        11,
+        14
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        14
+      ]
+    },
+    {
+      "step": 10,
+      "before_space_util": 47.8,
+      "after_space_util": 50.8,
+      "window_before": [
+        0,
+        1,
+        10,
+        11,
+        14
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        14
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 14,
+      "placement": {
+        "package_id": 14,
+        "pos_vox": [
+          0,
+          6,
+          0
+        ],
+        "size_vox": [
+          6,
+          9,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 14,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              6,
+              0
+            ],
+            "size_vox": [
+              6,
+              9,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        15
+      ],
+      "window_after": [
+        0,
+        1,
+        10,
+        11,
+        15
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        15
+      ]
+    },
+    {
+      "step": 11,
+      "before_space_util": 50.8,
+      "after_space_util": 52.800000000000004,
+      "window_before": [
+        0,
+        1,
+        10,
+        11,
+        15
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 1,
+          "slot": 1
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        15
+      ],
+      "selected_candidate_index": 1,
+      "selected_package_id": 1,
+      "placement": {
+        "package_id": 1,
+        "pos_vox": [
+          0,
+          15,
+          0
+        ],
+        "size_vox": [
+          3,
+          12,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 1,
+          "source": {
+            "kind": "buffer",
+            "slot": 1
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              15,
+              0
+            ],
+            "size_vox": [
+              3,
+              12,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        16
+      ],
+      "window_after": [
+        0,
+        10,
+        11,
+        15,
+        16
+      ],
+      "buffer_after": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        15,
+        16
+      ]
+    },
+    {
+      "step": 12,
+      "before_space_util": 52.800000000000004,
+      "after_space_util": 54.800000000000004,
+      "window_before": [
+        0,
+        10,
+        11,
+        15,
+        16
+      ],
+      "buffer_before": [
+        {
+          "package_id": 0,
+          "slot": 0
+        },
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        15,
+        16
+      ],
+      "selected_candidate_index": 0,
+      "selected_package_id": 0,
+      "placement": {
+        "package_id": 0,
+        "pos_vox": [
+          3,
+          15,
+          0
+        ],
+        "size_vox": [
+          3,
+          12,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 0,
+          "source": {
+            "kind": "buffer",
+            "slot": 0
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              3,
+              15,
+              0
+            ],
+            "size_vox": [
+              3,
+              12,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        17
+      ],
+      "window_after": [
+        10,
+        11,
+        15,
+        16,
+        17
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "step": 13,
+      "before_space_util": 54.800000000000004,
+      "after_space_util": 58.8,
+      "window_before": [
+        10,
+        11,
+        15,
+        16,
+        17
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        15,
+        16,
+        17
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 17,
+      "placement": {
+        "package_id": 17,
+        "pos_vox": [
+          0,
+          0,
+          12
+        ],
+        "size_vox": [
+          12,
+          6,
+          15
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 15,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 0
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 16,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 1
+          }
+        },
+        {
+          "order": 2,
+          "package_id": 17,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              0,
+              12
+            ],
+            "size_vox": [
+              12,
+              6,
+              15
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        18
+      ],
+      "window_after": [
+        10,
+        11,
+        15,
+        16,
+        18
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 15,
+          "slot": 0
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        18
+      ]
+    },
+    {
+      "step": 14,
+      "before_space_util": 58.8,
+      "after_space_util": 61.199999999999996,
+      "window_before": [
+        10,
+        11,
+        15,
+        16,
+        18
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 15,
+          "slot": 0
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        18
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 18,
+      "placement": {
+        "package_id": 18,
+        "pos_vox": [
+          6,
+          21,
+          0
+        ],
+        "size_vox": [
+          9,
+          6,
+          12
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 18,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              6,
+              21,
+              0
+            ],
+            "size_vox": [
+              9,
+              6,
+              12
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        19
+      ],
+      "window_after": [
+        10,
+        11,
+        15,
+        16,
+        19
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 15,
+          "slot": 0
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        19
+      ]
+    },
+    {
+      "step": 15,
+      "before_space_util": 61.199999999999996,
+      "after_space_util": 62.4,
+      "window_before": [
+        10,
+        11,
+        15,
+        16,
+        19
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 15,
+          "slot": 0
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        19
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 19,
+      "placement": {
+        "package_id": 19,
+        "pos_vox": [
+          0,
+          27,
+          0
+        ],
+        "size_vox": [
+          9,
+          3,
+          12
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 19,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              27,
+              0
+            ],
+            "size_vox": [
+              9,
+              3,
+              12
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        20
+      ],
+      "window_after": [
+        10,
+        11,
+        15,
+        16,
+        20
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 15,
+          "slot": 0
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        20
+      ]
+    },
+    {
+      "step": 16,
+      "before_space_util": 62.4,
+      "after_space_util": 62.8,
+      "window_before": [
+        10,
+        11,
+        15,
+        16,
+        20
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 15,
+          "slot": 0
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        20
+      ],
+      "selected_candidate_index": 2,
+      "selected_package_id": 15,
+      "placement": {
+        "package_id": 15,
+        "pos_vox": [
+          6,
+          18,
+          0
+        ],
+        "size_vox": [
+          3,
+          3,
+          12
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 15,
+          "source": {
+            "kind": "buffer",
+            "slot": 0
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              6,
+              18,
+              0
+            ],
+            "size_vox": [
+              3,
+              3,
+              12
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        21
+      ],
+      "window_after": [
+        10,
+        11,
+        16,
+        20,
+        21
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        20,
+        21
+      ]
+    },
+    {
+      "step": 17,
+      "before_space_util": 62.8,
+      "after_space_util": 63.0,
+      "window_before": [
+        10,
+        11,
+        16,
+        20,
+        21
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        20,
+        21
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 21,
+      "placement": {
+        "package_id": 21,
+        "pos_vox": [
+          6,
+          18,
+          12
+        ],
+        "size_vox": [
+          3,
+          6,
+          3
+        ],
+        "rotation_index": 1
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 20,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 0
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 21,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              6,
+              18,
+              12
+            ],
+            "size_vox": [
+              3,
+              6,
+              3
+            ],
+            "rotation_index": 1
+          }
+        }
+      ],
+      "arrivals_after": [
+        22
+      ],
+      "window_after": [
+        10,
+        11,
+        16,
+        20,
+        22
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_after": [
+        22
+      ]
+    },
+    {
+      "step": 18,
+      "before_space_util": 63.0,
+      "after_space_util": 63.800000000000004,
+      "window_before": [
+        10,
+        11,
+        16,
+        20,
+        22
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 11,
+          "slot": 3
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_before": [
+        22
+      ],
+      "selected_candidate_index": 1,
+      "selected_package_id": 11,
+      "placement": {
+        "package_id": 11,
+        "pos_vox": [
+          9,
+          27,
+          0
+        ],
+        "size_vox": [
+          6,
+          3,
+          12
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 11,
+          "source": {
+            "kind": "buffer",
+            "slot": 3
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              9,
+              27,
+              0
+            ],
+            "size_vox": [
+              6,
+              3,
+              12
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        23
+      ],
+      "window_after": [
+        10,
+        16,
+        20,
+        22,
+        23
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_after": [
+        22,
+        23
+      ]
+    },
+    {
+      "step": 19,
+      "before_space_util": 63.800000000000004,
+      "after_space_util": 67.4,
+      "window_before": [
+        10,
+        16,
+        20,
+        22,
+        23
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 16,
+          "slot": 1
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_before": [
+        22,
+        23
+      ],
+      "selected_candidate_index": 1,
+      "selected_package_id": 16,
+      "placement": {
+        "package_id": 16,
+        "pos_vox": [
+          21,
+          21,
+          12
+        ],
+        "size_vox": [
+          9,
+          9,
+          12
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 16,
+          "source": {
+            "kind": "buffer",
+            "slot": 1
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              21,
+              21,
+              12
+            ],
+            "size_vox": [
+              9,
+              9,
+              12
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        24
+      ],
+      "window_after": [
+        10,
+        20,
+        22,
+        23,
+        24
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_after": [
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "step": 20,
+      "before_space_util": 67.4,
+      "after_space_util": 67.80000000000001,
+      "window_before": [
+        10,
+        20,
+        22,
+        23,
+        24
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_before": [
+        22,
+        23,
+        24
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 23,
+      "placement": {
+        "package_id": 23,
+        "pos_vox": [
+          9,
+          21,
+          12
+        ],
+        "size_vox": [
+          6,
+          6,
+          3
+        ],
+        "rotation_index": 3
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 22,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 1
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 23,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              9,
+              21,
+              12
+            ],
+            "size_vox": [
+              6,
+              6,
+              3
+            ],
+            "rotation_index": 3
+          }
+        }
+      ],
+      "arrivals_after": [
+        25
+      ],
+      "window_after": [
+        10,
+        20,
+        22,
+        24,
+        25
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        24,
+        25
+      ]
+    },
+    {
+      "step": 21,
+      "before_space_util": 67.80000000000001,
+      "after_space_util": 70.8,
+      "window_before": [
+        10,
+        20,
+        22,
+        24,
+        25
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        24,
+        25
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 24,
+      "placement": {
+        "package_id": 24,
+        "pos_vox": [
+          21,
+          15,
+          15
+        ],
+        "size_vox": [
+          9,
+          6,
+          15
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 24,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              21,
+              15,
+              15
+            ],
+            "size_vox": [
+              9,
+              6,
+              15
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        26
+      ],
+      "window_after": [
+        10,
+        20,
+        22,
+        25,
+        26
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        25,
+        26
+      ]
+    },
+    {
+      "step": 22,
+      "before_space_util": 70.8,
+      "after_space_util": 74.8,
+      "window_before": [
+        10,
+        20,
+        22,
+        25,
+        26
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        25,
+        26
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 25,
+      "placement": {
+        "package_id": 25,
+        "pos_vox": [
+          0,
+          6,
+          15
+        ],
+        "size_vox": [
+          15,
+          6,
+          12
+        ],
+        "rotation_index": 4
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 25,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              6,
+              15
+            ],
+            "size_vox": [
+              15,
+              6,
+              12
+            ],
+            "rotation_index": 4
+          }
+        }
+      ],
+      "arrivals_after": [
+        27
+      ],
+      "window_after": [
+        10,
+        20,
+        22,
+        26,
+        27
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        26,
+        27
+      ]
+    },
+    {
+      "step": 23,
+      "before_space_util": 74.8,
+      "after_space_util": 75.7,
+      "window_before": [
+        10,
+        20,
+        22,
+        26,
+        27
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        26,
+        27
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 26,
+      "placement": {
+        "package_id": 26,
+        "pos_vox": [
+          21,
+          21,
+          24
+        ],
+        "size_vox": [
+          9,
+          9,
+          3
+        ],
+        "rotation_index": 3
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 26,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              21,
+              21,
+              24
+            ],
+            "size_vox": [
+              9,
+              9,
+              3
+            ],
+            "rotation_index": 3
+          }
+        }
+      ],
+      "arrivals_after": [
+        28
+      ],
+      "window_after": [
+        10,
+        20,
+        22,
+        27,
+        28
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        27,
+        28
+      ]
+    },
+    {
+      "step": 24,
+      "before_space_util": 75.7,
+      "after_space_util": 78.10000000000001,
+      "window_before": [
+        10,
+        20,
+        22,
+        27,
+        28
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 22,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        27,
+        28
+      ],
+      "selected_candidate_index": 2,
+      "selected_package_id": 22,
+      "placement": {
+        "package_id": 22,
+        "pos_vox": [
+          15,
+          15,
+          15
+        ],
+        "size_vox": [
+          6,
+          9,
+          12
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 22,
+          "source": {
+            "kind": "buffer",
+            "slot": 1
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              15,
+              15,
+              15
+            ],
+            "size_vox": [
+              6,
+              9,
+              12
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        29
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        28,
+        29
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_after": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "step": 25,
+      "before_space_util": 78.10000000000001,
+      "after_space_util": 79.0,
+      "window_before": [
+        10,
+        20,
+        27,
+        28,
+        29
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_before": [
+        27,
+        28,
+        29
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 28,
+      "placement": {
+        "package_id": 28,
+        "pos_vox": [
+          21,
+          21,
+          27
+        ],
+        "size_vox": [
+          9,
+          9,
+          3
+        ],
+        "rotation_index": 3
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 27,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 1
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 28,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              21,
+              21,
+              27
+            ],
+            "size_vox": [
+              9,
+              9,
+              3
+            ],
+            "rotation_index": 3
+          }
+        }
+      ],
+      "arrivals_after": [
+        30
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        29,
+        30
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        29,
+        30
+      ]
+    },
+    {
+      "step": 26,
+      "before_space_util": 79.0,
+      "after_space_util": 79.80000000000001,
+      "window_before": [
+        10,
+        20,
+        27,
+        29,
+        30
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        29,
+        30
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 30,
+      "placement": {
+        "package_id": 30,
+        "pos_vox": [
+          12,
+          0,
+          15
+        ],
+        "size_vox": [
+          3,
+          6,
+          12
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 29,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 3
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 30,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              12,
+              0,
+              15
+            ],
+            "size_vox": [
+              3,
+              6,
+              12
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        31
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        29,
+        31
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 29,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        31
+      ]
+    },
+    {
+      "step": 27,
+      "before_space_util": 79.80000000000001,
+      "after_space_util": 80.60000000000001,
+      "window_before": [
+        10,
+        20,
+        27,
+        29,
+        31
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 29,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        31
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 31,
+      "placement": {
+        "package_id": 31,
+        "pos_vox": [
+          9,
+          0,
+          27
+        ],
+        "size_vox": [
+          6,
+          12,
+          3
+        ],
+        "rotation_index": 3
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 31,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              9,
+              0,
+              27
+            ],
+            "size_vox": [
+              6,
+              12,
+              3
+            ],
+            "rotation_index": 3
+          }
+        }
+      ],
+      "arrivals_after": [
+        32
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        29,
+        32
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 29,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        32
+      ]
+    },
+    {
+      "step": 28,
+      "before_space_util": 80.60000000000001,
+      "after_space_util": 81.8,
+      "window_before": [
+        10,
+        20,
+        27,
+        29,
+        32
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 29,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        32
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 29,
+      "placement": {
+        "package_id": 29,
+        "pos_vox": [
+          0,
+          0,
+          27
+        ],
+        "size_vox": [
+          9,
+          12,
+          3
+        ],
+        "rotation_index": 3
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 29,
+          "source": {
+            "kind": "buffer",
+            "slot": 3
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              0,
+              27
+            ],
+            "size_vox": [
+              9,
+              12,
+              3
+            ],
+            "rotation_index": 3
+          }
+        }
+      ],
+      "arrivals_after": [
+        33
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        32,
+        33
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        32,
+        33
+      ]
+    },
+    {
+      "step": 29,
+      "before_space_util": 81.8,
+      "after_space_util": 83.39999999999999,
+      "window_before": [
+        10,
+        20,
+        27,
+        32,
+        33
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        32,
+        33
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 33,
+      "placement": {
+        "package_id": 33,
+        "pos_vox": [
+          15,
+          24,
+          15
+        ],
+        "size_vox": [
+          6,
+          6,
+          12
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 32,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 3
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 33,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              15,
+              24,
+              15
+            ],
+            "size_vox": [
+              6,
+              6,
+              12
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        34
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        32,
+        34
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 32,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        34
+      ]
+    },
+    {
+      "step": 30,
+      "before_space_util": 83.39999999999999,
+      "after_space_util": 84.39999999999999,
+      "window_before": [
+        10,
+        20,
+        27,
+        32,
+        34
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 32,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        34
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 34,
+      "placement": {
+        "package_id": 34,
+        "pos_vox": [
+          15,
+          15,
+          27
+        ],
+        "size_vox": [
+          6,
+          15,
+          3
+        ],
+        "rotation_index": 3
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 34,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              15,
+              15,
+              27
+            ],
+            "size_vox": [
+              6,
+              15,
+              3
+            ],
+            "rotation_index": 3
+          }
+        }
+      ],
+      "arrivals_after": [
+        35
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        32,
+        35
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 32,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        35
+      ]
+    },
+    {
+      "step": 31,
+      "before_space_util": 84.39999999999999,
+      "after_space_util": 85.6,
+      "window_before": [
+        10,
+        20,
+        27,
+        32,
+        35
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 32,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        35
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 35,
+      "placement": {
+        "package_id": 35,
+        "pos_vox": [
+          9,
+          12,
+          15
+        ],
+        "size_vox": [
+          6,
+          6,
+          9
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 35,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              9,
+              12,
+              15
+            ],
+            "size_vox": [
+              6,
+              6,
+              9
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        36
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        32,
+        36
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 32,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        36
+      ]
+    },
+    {
+      "step": 32,
+      "before_space_util": 85.6,
+      "after_space_util": 87.6,
+      "window_before": [
+        10,
+        20,
+        27,
+        32,
+        36
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        },
+        {
+          "package_id": 32,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        36
+      ],
+      "selected_candidate_index": 3,
+      "selected_package_id": 32,
+      "placement": {
+        "package_id": 32,
+        "pos_vox": [
+          12,
+          18,
+          15
+        ],
+        "size_vox": [
+          3,
+          12,
+          15
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 32,
+          "source": {
+            "kind": "buffer",
+            "slot": 3
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              12,
+              18,
+              15
+            ],
+            "size_vox": [
+              3,
+              12,
+              15
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        37
+      ],
+      "window_after": [
+        10,
+        20,
+        27,
+        36,
+        37
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        36,
+        37
+      ]
+    },
+    {
+      "step": 33,
+      "before_space_util": 87.6,
+      "after_space_util": 89.60000000000001,
+      "window_before": [
+        10,
+        20,
+        27,
+        36,
+        37
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 27,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        36,
+        37
+      ],
+      "selected_candidate_index": 2,
+      "selected_package_id": 27,
+      "placement": {
+        "package_id": 27,
+        "pos_vox": [
+          0,
+          27,
+          12
+        ],
+        "size_vox": [
+          12,
+          3,
+          15
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 27,
+          "source": {
+            "kind": "buffer",
+            "slot": 1
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              27,
+              12
+            ],
+            "size_vox": [
+              12,
+              3,
+              15
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        38
+      ],
+      "window_after": [
+        10,
+        20,
+        36,
+        37,
+        38
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_after": [
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "step": 34,
+      "before_space_util": 89.60000000000001,
+      "after_space_util": 92.60000000000001,
+      "window_before": [
+        10,
+        20,
+        36,
+        37,
+        38
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        }
+      ],
+      "visible_queue_before": [
+        36,
+        37,
+        38
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 38,
+      "placement": {
+        "package_id": 38,
+        "pos_vox": [
+          0,
+          12,
+          15
+        ],
+        "size_vox": [
+          9,
+          6,
+          15
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 36,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 1
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 37,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 3
+          }
+        },
+        {
+          "order": 2,
+          "package_id": 38,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              12,
+              15
+            ],
+            "size_vox": [
+              9,
+              6,
+              15
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        39
+      ],
+      "window_after": [
+        10,
+        20,
+        36,
+        37,
+        39
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 36,
+          "slot": 1
+        },
+        {
+          "package_id": 37,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        39
+      ]
+    },
+    {
+      "step": 35,
+      "before_space_util": 92.60000000000001,
+      "after_space_util": 93.8,
+      "window_before": [
+        10,
+        20,
+        36,
+        37,
+        39
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 20,
+          "slot": 0
+        },
+        {
+          "package_id": 36,
+          "slot": 1
+        },
+        {
+          "package_id": 37,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        39
+      ],
+      "selected_candidate_index": 1,
+      "selected_package_id": 20,
+      "placement": {
+        "package_id": 20,
+        "pos_vox": [
+          0,
+          24,
+          15
+        ],
+        "size_vox": [
+          9,
+          3,
+          12
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 20,
+          "source": {
+            "kind": "buffer",
+            "slot": 0
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              24,
+              15
+            ],
+            "size_vox": [
+              9,
+              3,
+              12
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        40
+      ],
+      "window_after": [
+        10,
+        36,
+        37,
+        39,
+        40
+      ],
+      "buffer_after": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 36,
+          "slot": 1
+        },
+        {
+          "package_id": 37,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        39,
+        40
+      ]
+    },
+    {
+      "step": 36,
+      "before_space_util": 93.8,
+      "after_space_util": 95.0,
+      "window_before": [
+        10,
+        36,
+        37,
+        39,
+        40
+      ],
+      "buffer_before": [
+        {
+          "package_id": 10,
+          "slot": 2
+        },
+        {
+          "package_id": 36,
+          "slot": 1
+        },
+        {
+          "package_id": 37,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        39,
+        40
+      ],
+      "selected_candidate_index": 0,
+      "selected_package_id": 10,
+      "placement": {
+        "package_id": 10,
+        "pos_vox": [
+          9,
+          18,
+          15
+        ],
+        "size_vox": [
+          3,
+          9,
+          12
+        ],
+        "rotation_index": 0
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 10,
+          "source": {
+            "kind": "buffer",
+            "slot": 2
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              9,
+              18,
+              15
+            ],
+            "size_vox": [
+              3,
+              9,
+              12
+            ],
+            "rotation_index": 0
+          }
+        }
+      ],
+      "arrivals_after": [
+        41
+      ],
+      "window_after": [
+        36,
+        37,
+        39,
+        40,
+        41
+      ],
+      "buffer_after": [
+        {
+          "package_id": 36,
+          "slot": 1
+        },
+        {
+          "package_id": 37,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "step": 37,
+      "before_space_util": 95.0,
+      "after_space_util": 96.2,
+      "window_before": [
+        36,
+        37,
+        39,
+        40,
+        41
+      ],
+      "buffer_before": [
+        {
+          "package_id": 36,
+          "slot": 1
+        },
+        {
+          "package_id": 37,
+          "slot": 3
+        }
+      ],
+      "visible_queue_before": [
+        39,
+        40,
+        41
+      ],
+      "selected_candidate_index": 1,
+      "selected_package_id": 37,
+      "placement": {
+        "package_id": 37,
+        "pos_vox": [
+          0,
+          21,
+          15
+        ],
+        "size_vox": [
+          9,
+          3,
+          12
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 37,
+          "source": {
+            "kind": "buffer",
+            "slot": 3
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              21,
+              15
+            ],
+            "size_vox": [
+              9,
+              3,
+              12
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        42
+      ],
+      "window_after": [
+        36,
+        39,
+        40,
+        41,
+        42
+      ],
+      "buffer_after": [
+        {
+          "package_id": 36,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "step": 38,
+      "before_space_util": 96.2,
+      "after_space_util": 96.8,
+      "window_before": [
+        36,
+        39,
+        40,
+        41,
+        42
+      ],
+      "buffer_before": [
+        {
+          "package_id": 36,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "selected_candidate_index": 1,
+      "selected_package_id": 39,
+      "placement": {
+        "package_id": 39,
+        "pos_vox": [
+          0,
+          18,
+          15
+        ],
+        "size_vox": [
+          9,
+          3,
+          6
+        ],
+        "rotation_index": 4
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 39,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              18,
+              15
+            ],
+            "size_vox": [
+              9,
+              3,
+              6
+            ],
+            "rotation_index": 4
+          }
+        }
+      ],
+      "arrivals_after": [
+        43
+      ],
+      "window_after": [
+        36,
+        40,
+        41,
+        42,
+        43
+      ],
+      "buffer_after": [
+        {
+          "package_id": 36,
+          "slot": 1
+        }
+      ],
+      "visible_queue_after": [
+        40,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "step": 39,
+      "before_space_util": 96.8,
+      "after_space_util": 97.7,
+      "window_before": [
+        36,
+        40,
+        41,
+        42,
+        43
+      ],
+      "buffer_before": [
+        {
+          "package_id": 36,
+          "slot": 1
+        }
+      ],
+      "visible_queue_before": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "selected_candidate_index": 0,
+      "selected_package_id": 36,
+      "placement": {
+        "package_id": 36,
+        "pos_vox": [
+          0,
+          18,
+          21
+        ],
+        "size_vox": [
+          9,
+          3,
+          9
+        ],
+        "rotation_index": 2
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 36,
+          "source": {
+            "kind": "buffer",
+            "slot": 1
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              18,
+              21
+            ],
+            "size_vox": [
+              9,
+              3,
+              9
+            ],
+            "rotation_index": 2
+          }
+        }
+      ],
+      "arrivals_after": [
+        44
+      ],
+      "window_after": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "buffer_after": [],
+      "visible_queue_after": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "step": 40,
+      "before_space_util": 97.7,
+      "after_space_util": 98.5,
+      "window_before": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "buffer_before": [],
+      "visible_queue_before": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "selected_candidate_index": 4,
+      "selected_package_id": 44,
+      "placement": {
+        "package_id": 44,
+        "pos_vox": [
+          0,
+          21,
+          27
+        ],
+        "size_vox": [
+          12,
+          6,
+          3
+        ],
+        "rotation_index": 5
+      },
+      "moves": [
+        {
+          "order": 0,
+          "package_id": 40,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 0
+          }
+        },
+        {
+          "order": 1,
+          "package_id": 41,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 1
+          }
+        },
+        {
+          "order": 2,
+          "package_id": 42,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 2
+          }
+        },
+        {
+          "order": 3,
+          "package_id": 43,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "buffer",
+            "slot": 3
+          }
+        },
+        {
+          "order": 4,
+          "package_id": 44,
+          "source": {
+            "kind": "conveyor"
+          },
+          "destination": {
+            "kind": "container",
+            "pos_vox": [
+              0,
+              21,
+              27
+            ],
+            "size_vox": [
+              12,
+              6,
+              3
+            ],
+            "rotation_index": 5
+          }
+        }
+      ],
+      "arrivals_after": [
+        45
+      ],
+      "window_after": [
+        40,
+        41,
+        42,
+        43,
+        45
+      ],
+      "buffer_after": [
+        {
+          "package_id": 40,
+          "slot": 0
+        },
+        {
+          "package_id": 41,
+          "slot": 1
+        },
+        {
+          "package_id": 42,
+          "slot": 2
+        },
+        {
+          "package_id": 43,
+          "slot": 3
+        }
+      ],
+      "visible_queue_after": [
+        45
+      ]
+    }
+  ],
+  "final_placements": [
+    {
+      "package_id": 4,
+      "pos_vox": [
+        18,
+        0,
+        0
+      ],
+      "size_vox": [
+        12,
+        15,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 5,
+      "pos_vox": [
+        21,
+        21,
+        0
+      ],
+      "size_vox": [
+        9,
+        9,
+        12
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 2,
+      "pos_vox": [
+        18,
+        15,
+        0
+      ],
+      "size_vox": [
+        12,
+        6,
+        15
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 7,
+      "pos_vox": [
+        12,
+        0,
+        0
+      ],
+      "size_vox": [
+        6,
+        12,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 8,
+      "pos_vox": [
+        15,
+        21,
+        0
+      ],
+      "size_vox": [
+        6,
+        9,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 9,
+      "pos_vox": [
+        12,
+        12,
+        0
+      ],
+      "size_vox": [
+        6,
+        9,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 6,
+      "pos_vox": [
+        0,
+        0,
+        0
+      ],
+      "size_vox": [
+        12,
+        6,
+        12
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 3,
+      "pos_vox": [
+        9,
+        6,
+        0
+      ],
+      "size_vox": [
+        3,
+        15,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 12,
+      "pos_vox": [
+        6,
+        6,
+        0
+      ],
+      "size_vox": [
+        3,
+        12,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 13,
+      "pos_vox": [
+        15,
+        0,
+        15
+      ],
+      "size_vox": [
+        15,
+        15,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 14,
+      "pos_vox": [
+        0,
+        6,
+        0
+      ],
+      "size_vox": [
+        6,
+        9,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 1,
+      "pos_vox": [
+        0,
+        15,
+        0
+      ],
+      "size_vox": [
+        3,
+        12,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 0,
+      "pos_vox": [
+        3,
+        15,
+        0
+      ],
+      "size_vox": [
+        3,
+        12,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 17,
+      "pos_vox": [
+        0,
+        0,
+        12
+      ],
+      "size_vox": [
+        12,
+        6,
+        15
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 18,
+      "pos_vox": [
+        6,
+        21,
+        0
+      ],
+      "size_vox": [
+        9,
+        6,
+        12
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 19,
+      "pos_vox": [
+        0,
+        27,
+        0
+      ],
+      "size_vox": [
+        9,
+        3,
+        12
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 15,
+      "pos_vox": [
+        6,
+        18,
+        0
+      ],
+      "size_vox": [
+        3,
+        3,
+        12
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 21,
+      "pos_vox": [
+        6,
+        18,
+        12
+      ],
+      "size_vox": [
+        3,
+        6,
+        3
+      ],
+      "rotation_index": 1
+    },
+    {
+      "package_id": 11,
+      "pos_vox": [
+        9,
+        27,
+        0
+      ],
+      "size_vox": [
+        6,
+        3,
+        12
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 16,
+      "pos_vox": [
+        21,
+        21,
+        12
+      ],
+      "size_vox": [
+        9,
+        9,
+        12
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 23,
+      "pos_vox": [
+        9,
+        21,
+        12
+      ],
+      "size_vox": [
+        6,
+        6,
+        3
+      ],
+      "rotation_index": 3
+    },
+    {
+      "package_id": 24,
+      "pos_vox": [
+        21,
+        15,
+        15
+      ],
+      "size_vox": [
+        9,
+        6,
+        15
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 25,
+      "pos_vox": [
+        0,
+        6,
+        15
+      ],
+      "size_vox": [
+        15,
+        6,
+        12
+      ],
+      "rotation_index": 4
+    },
+    {
+      "package_id": 26,
+      "pos_vox": [
+        21,
+        21,
+        24
+      ],
+      "size_vox": [
+        9,
+        9,
+        3
+      ],
+      "rotation_index": 3
+    },
+    {
+      "package_id": 22,
+      "pos_vox": [
+        15,
+        15,
+        15
+      ],
+      "size_vox": [
+        6,
+        9,
+        12
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 28,
+      "pos_vox": [
+        21,
+        21,
+        27
+      ],
+      "size_vox": [
+        9,
+        9,
+        3
+      ],
+      "rotation_index": 3
+    },
+    {
+      "package_id": 30,
+      "pos_vox": [
+        12,
+        0,
+        15
+      ],
+      "size_vox": [
+        3,
+        6,
+        12
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 31,
+      "pos_vox": [
+        9,
+        0,
+        27
+      ],
+      "size_vox": [
+        6,
+        12,
+        3
+      ],
+      "rotation_index": 3
+    },
+    {
+      "package_id": 29,
+      "pos_vox": [
+        0,
+        0,
+        27
+      ],
+      "size_vox": [
+        9,
+        12,
+        3
+      ],
+      "rotation_index": 3
+    },
+    {
+      "package_id": 33,
+      "pos_vox": [
+        15,
+        24,
+        15
+      ],
+      "size_vox": [
+        6,
+        6,
+        12
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 34,
+      "pos_vox": [
+        15,
+        15,
+        27
+      ],
+      "size_vox": [
+        6,
+        15,
+        3
+      ],
+      "rotation_index": 3
+    },
+    {
+      "package_id": 35,
+      "pos_vox": [
+        9,
+        12,
+        15
+      ],
+      "size_vox": [
+        6,
+        6,
+        9
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 32,
+      "pos_vox": [
+        12,
+        18,
+        15
+      ],
+      "size_vox": [
+        3,
+        12,
+        15
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 27,
+      "pos_vox": [
+        0,
+        27,
+        12
+      ],
+      "size_vox": [
+        12,
+        3,
+        15
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 38,
+      "pos_vox": [
+        0,
+        12,
+        15
+      ],
+      "size_vox": [
+        9,
+        6,
+        15
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 20,
+      "pos_vox": [
+        0,
+        24,
+        15
+      ],
+      "size_vox": [
+        9,
+        3,
+        12
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 10,
+      "pos_vox": [
+        9,
+        18,
+        15
+      ],
+      "size_vox": [
+        3,
+        9,
+        12
+      ],
+      "rotation_index": 0
+    },
+    {
+      "package_id": 37,
+      "pos_vox": [
+        0,
+        21,
+        15
+      ],
+      "size_vox": [
+        9,
+        3,
+        12
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 39,
+      "pos_vox": [
+        0,
+        18,
+        15
+      ],
+      "size_vox": [
+        9,
+        3,
+        6
+      ],
+      "rotation_index": 4
+    },
+    {
+      "package_id": 36,
+      "pos_vox": [
+        0,
+        18,
+        21
+      ],
+      "size_vox": [
+        9,
+        3,
+        9
+      ],
+      "rotation_index": 2
+    },
+    {
+      "package_id": 44,
+      "pos_vox": [
+        0,
+        21,
+        27
+      ],
+      "size_vox": [
+        12,
+        6,
+        3
+      ],
+      "rotation_index": 5
+    }
+  ],
+  "terminal": {
+    "final_space_util": 98.5,
+    "total_reward": 9.849999999999996,
+    "valid_final": true,
+    "buffer": [
+      {
+        "package_id": 40,
+        "slot": 0
+      },
+      {
+        "package_id": 41,
+        "slot": 1
+      },
+      {
+        "package_id": 42,
+        "slot": 2
+      },
+      {
+        "package_id": 43,
+        "slot": 3
+      }
+    ],
+    "visible_queue": [
+      45
+    ]
+  }
+}
