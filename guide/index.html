@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Online 3D Bin Packing Replay Guide</title>
-  <meta name="description" content="Learn how to read an online 3D bin packing replay, inspect a recorded decision, and interpret the SF, JD, and Random trajectory groups.">
+  <title>Online 3D Bin Packing and Mixed-Case Palletizing Guide</title>
+  <meta name="description" content="Learn how limited buffers, box selection, and 3D placement shape online bin packing and mixed-case palletizing. Follow a recorded replay step by step.">
   <link rel="canonical" href="https://catooth.github.io/sar-3dbp/guide/">
   <link rel="alternate" hreflang="en" href="https://catooth.github.io/sar-3dbp/guide/">
   <link rel="alternate" hreflang="zh-CN" href="https://catooth.github.io/sar-3dbp/guide/zh.html">
@@ -16,16 +16,31 @@
       <a href="../">Open 3D-BPP Lab</a>
       <a href="./zh.html" lang="zh-CN">简体中文</a>
     </nav>
-    <h1>Online 3D bin packing replay guide</h1>
-    <p>Online 3D bin packing places items into a three-dimensional container as they arrive. In these recorded experiments, each decision works with a limited window of available items. The replay visualizes the conveyor, temporary buffer, and final box placements in a browser with JavaScript and WebGL.</p>
+    <h1>Online 3D bin packing and mixed-case palletizing</h1>
+    <p>Online 3D bin packing places boxes into a three-dimensional container as they arrive. Each placement is committed with only a limited view of upcoming boxes. In buffered 3D-BPP, some arrivals can wait in a buffer so the packing policy can choose which available box to place next. The demo replays recorded simulations of cuboid parcels and requires a browser with JavaScript and WebGL.</p>
 
-    <h2>How to inspect a packing decision</h2>
-    <p>Choose a trajectory and click Step to advance one decision. The event stream shows which item was selected, buffered, or packed. The packing status panel shows the packed item count and space utilization.</p>
+    <h2>How are boxes and placements chosen?</h2>
+    <p>A voxel grid divides the container into small cubes and marks each one as occupied or empty. The first decision stage matches eligible boxes to the overall shape of the remaining space. The second compares feasible orientations and positions for the selected box using local geometry such as bottom support, side contact, and placement height. Two feasible positions for the same box add the same volume, but they may leave differently shaped gaps and change what can fit next.</p>
 
-    <h2>Which trajectories are included?</h2>
-    <p>The library contains 30 recorded trajectories, with 10 each from the SF, JD, and Random data groups. All 30 use a five-item candidate window, an eight-item visible conveyor queue, a 30 × 30 × 30 voxel container, and six allowed orientations.</p>
+    <h2>How does this relate to warehouse palletizing?</h2>
+    <p>Mixed-case palletizing stacks boxes of different sizes on the same pallet. In a warehouse with a conveyor, arrival order and limited staging space make box selection and placement closely related. A physical palletizing system also needs to account for load-bearing limits, stack stability, and robot access. The demo illustrates the packing decisions by playing back a simulated container.</p>
+
+    <h2>Reading the trajectory settings</h2>
+    <p>The library contains 30 recorded trajectories, with 10 each from the SF, JD, and Random data groups. Every replay uses a 30 × 30 × 30 voxel container (R = 30) and six allowed orientation codes (O = 6).</p>
     <ul>
-      <li><a href="../histories/106-sf-r30-k5-m8-o6-ev-top01-ep0451.json">View an SF example trajectory (JSON)</a></li>
+      <li><strong>Candidate window (K = 5).</strong> Up to five boxes are eligible for the next packing decision, including boxes on the conveyor and in the buffer.</li>
+      <li><strong>Buffer slots (4).</strong> Four staging positions in the simulated scene let earlier arrivals wait while a later box is packed.</li>
+      <li><strong>Visible conveyor queue (M = 8).</strong> The viewer can show up to eight incoming boxes on the conveyor. Boxes outside the candidate window wait until they become eligible.</li>
+    </ul>
+
+    <h2>Worked example from SF episode 451</h2>
+    <p>Open the lab and choose the SF trajectory ending in <code>ep0451.json</code>. Click Step, wait for the animation to finish, then click Step again. Follow the package IDs in the event stream and the utilization in the packing status panel. Space utilization is the percentage of the container volume occupied by packed boxes.</p>
+    <ol>
+      <li>Box #0 moves from the conveyor into the buffer and box #1 is packed. Space utilization reaches <strong>7.20%</strong>.</li>
+      <li>Box #0 moves from the buffer into the container. Space utilization rises to <strong>19.20%</strong>.</li>
+    </ol>
+    <ul>
+      <li><a href="../histories/106-sf-r30-k5-m8-o6-ev-top01-ep0451.json">View the recorded SF episode 451 (JSON)</a></li>
       <li><a href="https://github.com/Catooth/sar-3dbp">View the source repository</a></li>
     </ul>
   </main>
