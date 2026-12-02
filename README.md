@@ -5,6 +5,8 @@ browser with WebGL enabled.
 
 [Open Online 3D-BPP Lab](https://catooth.github.io/sar-3dbp/)
 
+Replay guide: [English](https://catooth.github.io/sar-3dbp/guide/) · [简体中文](https://catooth.github.io/sar-3dbp/guide/zh.html)
+
 ## Deploy to GitHub Pages
 
 1. Push the project files to the `main` branch of your GitHub repository.

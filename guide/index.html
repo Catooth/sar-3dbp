@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online 3D Bin Packing Replay Guide</title>
+  <meta name="description" content="Learn how to read an online 3D bin packing replay, inspect a recorded decision, and interpret the SF, JD, and Random trajectory groups.">
+  <link rel="canonical" href="https://catooth.github.io/sar-3dbp/guide/">
+  <link rel="alternate" hreflang="en" href="https://catooth.github.io/sar-3dbp/guide/">
+  <link rel="alternate" hreflang="zh-CN" href="https://catooth.github.io/sar-3dbp/guide/zh.html">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <nav aria-label="Guide navigation">
+      <a href="../">Open 3D-BPP Lab</a>
+      <a href="./zh.html" lang="zh-CN">简体中文</a>
+    </nav>
+    <h1>Online 3D bin packing replay guide</h1>
+    <p>Online 3D bin packing places items into a three-dimensional container as they arrive. In these recorded experiments, each decision works with a limited window of available items. The replay visualizes the conveyor, temporary buffer, and final box placements in a browser with JavaScript and WebGL.</p>
+
+    <h2>How to inspect a packing decision</h2>
+    <p>Choose a trajectory and click Step to advance one decision. The event stream shows which item was selected, buffered, or packed. Use the packing status panel to follow the packed item count and space utilization, and export the selected trajectory as JSON to inspect its recorded steps.</p>
+
+    <h2>Which trajectories are included?</h2>
+    <p>The library contains 30 recorded trajectories, with 10 each from the SF, JD, and Random data groups. All 30 use a five-item candidate window, an eight-item visible conveyor queue, a 30 × 30 × 30 voxel container, and six allowed orientations.</p>
+    <ul>
+      <li><a href="../histories/106-sf-r30-k5-m8-o6-ev-top01-ep0451.json">View an SF example trajectory (JSON)</a></li>
+      <li><a href="https://github.com/Catooth/sar-3dbp">View the source repository</a></li>
+    </ul>
+  </main>
+</body>
+</html>

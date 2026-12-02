@@ -6,6 +6,7 @@
   <title>Online 3D Bin Packing Replay | Online 3D-BPP Lab</title>
   <meta name="description" content="Replay 30 recorded online 3D bin packing trajectories. Inspect package placements, conveyor queues, buffer slots, and space utilization step by step.">
   <link rel="canonical" href="https://catooth.github.io/sar-3dbp/">
+  <link rel="help" href="./guide/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Online 3D-BPP Lab">
   <meta property="og:title" content="Online 3D Bin Packing Replay | Online 3D-BPP Lab">
@@ -124,7 +125,7 @@
     .btn-primary:hover:not(:disabled) { background: #334147; }
     .btn-ghost { background: transparent; }
 
-    .workspace { min-height: 0; display: grid; grid-template-columns: 286px minmax(0, 1fr) 292px; grid-template-rows: max(620px, calc(100vh - 58px)) auto; }
+    .workspace { min-height: 0; display: grid; grid-template-columns: 286px minmax(0, 1fr) 292px; }
     .side-panel { min-width: 0; overflow-y: auto; padding: 16px; background: var(--card); }
     .side-panel.left { border-right: 1px solid var(--border); }
     .side-panel.right { border-left: 1px solid var(--border); }
@@ -156,14 +157,6 @@
     .footer-actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .contact-details { display: grid; gap: 4px; font-style: normal; }
     .contact-details a { justify-self: start; color: var(--foreground); overflow-wrap: anywhere; }
-
-    .replay-guide { grid-column: 1 / -1; padding: 36px 16px; border-top: 1px solid var(--border); line-height: 1.6; }
-    .replay-guide-inner { max-width: 780px; margin: 0 auto; }
-    .replay-guide h2 { font-size: 1.4rem; }
-    .replay-guide h3 { margin: 18px 0 6px; font-size: 1rem; }
-    .replay-guide p { margin-bottom: 12px; }
-    .replay-guide a { color: var(--foreground); }
-    .replay-guide-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 
     .scene-panel { position: relative; min-width: 0; min-height: 620px; overflow: hidden; background: #687580; }
     #scene-host { position: absolute; inset: 0; }
@@ -230,7 +223,6 @@
       .side-panel.left { border-right: 0; border-bottom: 1px solid var(--border); }
       .scene-panel { min-height: 590px; height: 72vh; order: 2; }
       .side-panel.right { order: 3; display: block; border-top: 1px solid var(--border); }
-      .replay-guide { order: 4; }
       .side-panel.right .panel-section { border-bottom: 1px solid var(--border); margin-bottom: 18px; padding-bottom: 18px; }
       .status-line { width: 100%; }
     }
@@ -243,7 +235,7 @@
   </style>
   <script defer src="./vendor/three.js"></script>
   <script defer src="./vendor/OrbitControls.js"></script>
-  <script defer src="./app.js?v=ui-3"></script>
+  <script defer src="./app.js?v=ui-4"></script>
 </head>
 <body>
   <div class="app-shell" id="bpp-app">
@@ -388,23 +380,6 @@
           <div class="event-log text-small" id="event-log"></div>
         </section>
       </aside>
-
-      <section class="replay-guide" aria-labelledby="replay-guide-title">
-        <div class="replay-guide-inner">
-          <h2 id="replay-guide-title" data-i18n="guideTitle">Online 3D bin packing replay guide</h2>
-          <p data-i18n="guideIntroduction">Online 3D bin packing places items into a three-dimensional container as they arrive. In these recorded experiments, each decision works with a limited window of available items. The replay visualizes the conveyor, temporary buffer, and final box placements in a browser with JavaScript and WebGL.</p>
-
-          <h3 data-i18n="guideStepsTitle">How to inspect a packing decision</h3>
-          <p data-i18n="guideSteps">Choose a trajectory and click Step to advance one decision. The event stream shows which item was selected, buffered, or packed. Use the packing status panel to follow the packed item count and space utilization, and export the selected trajectory as JSON to inspect its recorded steps.</p>
-
-          <h3 data-i18n="guideDataTitle">Which trajectories are included?</h3>
-          <p data-i18n="guideData">The library contains 30 recorded trajectories, with 10 each from the SF, JD, and Random data groups. All 30 use a five-item candidate window, an eight-item visible conveyor queue, a 30 × 30 × 30 voxel container, and six allowed orientations.</p>
-          <div class="replay-guide-links">
-            <a href="./histories/106-sf-r30-k5-m8-o6-ev-top01-ep0451.json" data-i18n="guideExample">View an SF example trajectory (JSON)</a>
-            <a href="https://github.com/Catooth/sar-3dbp" data-i18n="guideRepository">View the source repository</a>
-          </div>
-        </div>
-      </section>
     </main>
   </div>
 </body>
