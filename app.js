@@ -31,6 +31,7 @@
         playbackSettings: 'Playback',
         language: 'Language',
         animationSpeed: 'Animation speed',
+        speedMultiplier: 'Animation speed multiplier',
         conveyorAnimation: 'Show conveyor stepping',
         packageLabels: 'Show package ID labels',
         sceneAria: 'Online 3D bin-packing replay',
@@ -130,7 +131,7 @@
         trajectoryConfigAria: '轨迹与实验配置', trajectoryLibrary: '轨迹库', trajectoryFile: '轨迹文件', refresh: '刷新',
         environmentConfig: '环境配置', bufferConfigK: '缓冲配置 K', visibleQueueM: '可见队列 M', bufferCapacity: '缓冲实际容量：', bufferRule: '，且 M 必须大于 K。',
         dataType: '数据类型', experiment: '实验', resolutionR: '分辨率 R', orientationCountO: '旋转数 O', playbackSettings: '播放设置', language: '语言',
-        animationSpeed: '动画速度', conveyorAnimation: '显示传送带步进动画', packageLabels: '显示包裹顶部数字标签',
+        animationSpeed: '动画速度', speedMultiplier: '动画速度倍率', conveyorAnimation: '显示传送带步进动画', packageLabels: '显示包裹顶部数字标签',
         sceneAria: '在线三维装箱轨迹回放', waitingTrajectory: '等待轨迹', conveyorIdle: '传送带待机', conveyorMoving: '传送带步进',
         experimentStatus: '实验状态', packingStatus: '装箱状态', utilization: '空间利用率', packed: '已装箱', bufferUse: '缓冲占用', decisionStep: '决策步',
         bufferSlots: '缓冲槽', visibleQueue: '可见传送队列', eventStream: '事件流', integerMinimum: '{field} 必须是大于等于 {minimum} 的整数', vectorLength: '{field} 必须包含三个值',
@@ -173,7 +174,7 @@
       'trajectory-select', 'refresh-btn', 'trajectory-source',
       'k-input', 'm-input', 'capacity-label', 'data-type-value', 'experiment-value',
       'resolution-value', 'orientation-value', 'episode-value', 'seed-value',
-      'language-select', 'speed-select', 'belt-toggle', 'labels-toggle', 'phase-badge', 'belt-badge',
+      'language-select', 'speed-slider', 'speed-input', 'belt-toggle', 'labels-toggle', 'phase-badge', 'belt-badge',
       'config-badge', 'util-value', 'packed-value',
       'buffer-value', 'step-value', 'buffer-list', 'queue-list', 'event-log', 'scene-host'
     ];
@@ -1176,6 +1177,20 @@
       loadTrace(JSON.parse(JSON.stringify(state.trace)), state.traceLabel, state.source);
     }
 
+    const speedSlider = el['speed-slider'];
+    const speedInput = el['speed-input'];
+
+    function setPlaybackSpeed(value) {
+      // The range input clamps and rounds to its declared min, max, and step.
+      speedSlider.valueAsNumber = Number.isFinite(value) ? value : state.speed;
+      state.speed = speedSlider.valueAsNumber;
+    }
+
+    function commitSpeedInput() {
+      setPlaybackSpeed(speedInput.valueAsNumber);
+      speedInput.value = state.speed.toFixed(1);
+    }
+
     el['run-btn'].addEventListener('click', autoLoop);
     el['pause-btn'].addEventListener('click', function () {
       state.paused = !state.paused;
@@ -1194,8 +1209,16 @@
     el['language-select'].addEventListener('change', function () {
       applyLanguage(this.value);
     });
-    el['speed-select'].addEventListener('change', function () {
-      state.speed = Number(this.value) || 1;
+    speedSlider.addEventListener('input', function () {
+      state.speed = speedSlider.valueAsNumber;
+      speedInput.value = state.speed.toFixed(1);
+    });
+    speedInput.addEventListener('input', function () {
+      if (speedInput.value && speedInput.validity.valid) setPlaybackSpeed(speedInput.valueAsNumber);
+    });
+    speedInput.addEventListener('blur', commitSpeedInput);
+    speedInput.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') commitSpeedInput();
     });
     el['belt-toggle'].addEventListener('change', function () {
       state.beltOn = this.checked;
