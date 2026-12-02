@@ -218,17 +218,34 @@
       .app-shell { height: 100dvh; min-height: 0; }
       .workspace { grid-template-rows: minmax(0, 1fr); }
       .scene-panel { min-height: 0; }
-      .side-panel { display: flex; flex-direction: column; }
+      .side-panel {
+        display: flex;
+        flex-direction: column;
+        container-type: size;
+        --panel-room: max(0px, 100cqh - 560px);
+      }
       .side-panel .panel-section { flex-shrink: 0; }
-      .sidebar-credit { margin-top: auto; padding-top: 4px; }
+      .side-panel.left { justify-content: space-between; }
+      .sidebar-credit { padding-top: 4px; }
       .side-panel.right .event-section { display: flex; flex: 1 0 4em; flex-direction: column; min-height: 0; padding-bottom: 0; }
-      .event-section .event-log { min-height: 0; max-height: none; }
+      .event-section .event-log { flex: 1; min-height: 0; max-height: none; }
     }
     @media (min-width: 900px) and (max-height: 700px) {
       .workspace { grid-template-columns: clamp(248px, 19vw, 300px) minmax(0, 1fr) clamp(266px, 20vw, 320px); gap: 8px; padding: 8px; }
       .side-panel { padding-block: 8px; }
       .panel-section { padding-bottom: 5px; margin-bottom: 5px; }
       .slot-row, .queue-row { min-height: 21px; }
+    }
+    @media (min-width: 900px) and (min-height: 701px) {
+      .side-panel .panel-section { padding-bottom: clamp(8px, 8px + var(--panel-room) * .03, 20px); }
+      .side-panel.left h2 { margin-bottom: clamp(8px, 8px + var(--panel-room) * .03, 18px); }
+      .side-panel.left .form-control, .side-panel.left .form-select, .side-panel.left .btn {
+        min-height: clamp(30px, 30px + var(--panel-room) * .045, 44px);
+      }
+      .switch-stack, .source-stack { gap: clamp(6px, 6px + var(--panel-room) * .035, 16px); }
+      .config-facts { row-gap: clamp(3px, 3px + var(--panel-room) * .025, 12px); }
+      .card { padding-block: clamp(5px, 5px + var(--panel-room) * .02, 12px); }
+      .slot-row, .queue-row { min-height: clamp(23px, 23px + var(--panel-room) * .05, 44px); }
     }
     @media (max-width: 899px) {
       .app-shell { display: block; }
