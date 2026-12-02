@@ -15,8 +15,7 @@ The root `.nojekyll` file enables direct publication of the static files.
 ## Trajectory library
 
 Select a bundled trajectory, then use **Play**, **Pause**, **Step**, and **Reset**
-to control the replay. **Import trajectory** adds a JSON file to the library in
-the importing browser. **Export current trajectory** downloads the current file.
+to control the replay. **Export current trajectory** downloads the current file.
 
 When adding or removing bundled files, update `trajectories.json` to match
 `histories/`. Keep trajectory URLs relative to the site root so they work under

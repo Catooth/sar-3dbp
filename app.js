@@ -19,7 +19,6 @@
         trajectoryLibrary: 'Trajectory library',
         trajectoryFile: 'Trajectory file',
         refresh: 'Refresh',
-        uploadTrajectory: 'Import trajectory',
         environmentConfig: 'Environment',
         bufferConfigK: 'Buffer window K',
         visibleQueueM: 'Visible queue M',
@@ -36,6 +35,7 @@
         packageLabels: 'Show package ID labels',
         trajectory: 'Trajectory',
         exportTrajectory: 'Export current trajectory',
+        contact: 'Contact',
         sceneAria: 'Online 3D bin-packing replay',
         waitingTrajectory: 'Waiting for trajectory',
         conveyorIdle: 'Conveyor idle',
@@ -99,7 +99,6 @@
         loadingFile: 'Loading {name}',
         loadFailed: 'Load failed: {message}',
         libraryUnavailable: 'Unable to read trajectory library',
-        importFailed: 'Import failed: {message}',
         paused: 'Paused',
         resumed: 'Playback resumed',
         empty: 'Empty',
@@ -109,16 +108,12 @@
         emptyQueue: 'Conveyor queue is empty',
         waitingWindow: 'waiting to enter window',
         noEvents: 'No events yet',
-        sourceHistory: 'History',
-        sourceUpload: 'Imported',
         readingTrajectories: 'Loading the trajectory library...',
         noTrajectories: 'No trajectory files',
-        libraryEmpty: 'The trajectory library is empty. Import a JSON trajectory.',
+        libraryEmpty: 'The trajectory library is empty.',
         trajectoriesAvailable: '{count} trajectories available',
         staticLibraryUnavailable: 'The published trajectory library could not be loaded',
         sourcePath: '{path}',
-        browserUpload: 'Stored in this browser: {name}',
-        uploadNotSaved: 'Upload was not saved',
         eventReplenish: 'Replenish',
         eventBuffer: 'Buffer',
         eventPack: 'Pack',
@@ -135,10 +130,10 @@
       zh: {
         threeMissing: 'Three.js 未加载', missingElements: '页面缺少元素：{elements}', loadingTrajectories: '正在读取轨迹',
         replayControls: '回放控制', play: '播放', pause: '暂停', resume: '继续', stepDecision: '单步决策', reset: '复位',
-        trajectoryConfigAria: '轨迹与实验配置', trajectoryLibrary: '轨迹库', trajectoryFile: '轨迹文件', refresh: '刷新', uploadTrajectory: '导入轨迹',
+        trajectoryConfigAria: '轨迹与实验配置', trajectoryLibrary: '轨迹库', trajectoryFile: '轨迹文件', refresh: '刷新',
         environmentConfig: '环境配置', bufferConfigK: '缓冲配置 K', visibleQueueM: '可见队列 M', bufferCapacity: '缓冲实际容量：', bufferRule: '，且 M 必须大于 K。',
         dataType: '数据类型', experiment: '实验', resolutionR: '分辨率 R', orientationCountO: '旋转数 O', playbackSettings: '播放设置', language: '语言',
-        animationSpeed: '动画速度', conveyorAnimation: '显示传送带步进动画', packageLabels: '显示包裹顶部数字标签', trajectory: '轨迹', exportTrajectory: '导出当前轨迹',
+        animationSpeed: '动画速度', conveyorAnimation: '显示传送带步进动画', packageLabels: '显示包裹顶部数字标签', trajectory: '轨迹', exportTrajectory: '导出当前轨迹', contact: '联系方式',
         sceneAria: '在线三维装箱轨迹回放', waitingTrajectory: '等待轨迹', conveyorIdle: '传送带待机', conveyorMoving: '传送带步进',
         experimentStatus: '实验状态', packingStatus: '装箱状态', utilization: '空间利用率', packed: '已装箱', bufferUse: '缓冲占用', decisionStep: '决策步',
         bufferSlots: '缓冲槽', visibleQueue: '可见传送队列', eventStream: '事件流', integerMinimum: '{field} 必须是大于等于 {minimum} 的整数', vectorLength: '{field} 必须包含三个值',
@@ -153,11 +148,11 @@
         beforeQueueMismatch: 'step {step} 的 visible_queue_before 与当前队列不一致', beforeBufferMismatch: 'step {step} 的 buffer_before 与当前缓冲区不一致', beforeWindowMismatch: 'step {step} 的 window_before 不一致',
         afterQueueMismatch: 'step {step} 的 visible_queue_after 与播放结果不一致', afterBufferMismatch: 'step {step} 的 buffer_after 与播放结果不一致', afterWindowMismatch: 'step {step} 的 window_after 与播放结果不一致',
         waitingStep: '等待 step {step}', playbackFailed: '播放失败：{message}', replayComplete: '轨迹播放完成', traceLoaded: '轨迹已加载', loadingFile: '正在加载 {name}', loadFailed: '加载失败：{message}',
-        libraryUnavailable: '无法读取轨迹目录', importFailed: '导入失败：{message}', paused: '已暂停', resumed: '继续播放', empty: '空', queueHead: '队首',
+        libraryUnavailable: '无法读取轨迹目录', paused: '已暂停', resumed: '继续播放', empty: '空', queueHead: '队首',
         noBufferSlots: 'K=1，无缓冲槽', slot: '槽 {slot}', emptyQueue: '传送队列为空', waitingWindow: '待进入窗口', noEvents: '暂无事件',
-        sourceHistory: '历史', sourceUpload: '已导入', readingTrajectories: '正在读取轨迹库…', noTrajectories: '没有轨迹文件', libraryEmpty: '轨迹库为空，可导入 JSON',
+        readingTrajectories: '正在读取轨迹库…', noTrajectories: '没有轨迹文件', libraryEmpty: '轨迹库为空',
         trajectoriesAvailable: '{count} 条轨迹可用', staticLibraryUnavailable: '无法读取已发布的轨迹库',
-        sourcePath: '{path}', browserUpload: '已保存在此浏览器：{name}', uploadNotSaved: '轨迹未保存',
+        sourcePath: '{path}',
         eventReplenish: '补充', eventBuffer: '暂存', eventPack: '装箱', eventDecision: '决策', eventComplete: '完成', eventLoad: '加载',
         messageReplenish: '#{id} 从队尾进入可见传送带', messageBuffer: '#{id} → 缓冲槽 {slot}', messagePack: '#{id} → ({x}, {y}, {z})', messageDecision: 'step {step} 选择 #{id}',
         messageComplete: '共播放 {count} 个决策步骤', messageLoad: '{label} · {dataType} · K{K} M{M} R{R} O{O}'
@@ -178,7 +173,7 @@
 
     const ids = [
       'status-dot', 'status-text', 'run-btn', 'pause-btn', 'step-btn', 'reset-btn',
-      'trajectory-select', 'refresh-btn', 'trajectory-upload', 'trajectory-source',
+      'trajectory-select', 'refresh-btn', 'trajectory-source',
       'k-input', 'm-input', 'capacity-label', 'data-type-value', 'experiment-value',
       'resolution-value', 'orientation-value', 'episode-value', 'seed-value',
       'language-select', 'speed-select', 'belt-toggle', 'labels-toggle', 'export-btn', 'phase-badge', 'belt-badge',
@@ -1073,7 +1068,6 @@
       el['export-btn'].disabled = !state.trace;
       el['refresh-btn'].disabled = state.busy || state.autoRunning;
       el['trajectory-select'].disabled = state.busy || state.autoRunning || !state.library.length;
-      el['trajectory-upload'].disabled = state.busy || state.autoRunning;
       el['belt-badge'].textContent = state.beltMoving ? t('conveyorMoving') : t('conveyorIdle');
       renderBuffer();
       renderQueue();
@@ -1093,46 +1087,9 @@
       return response.json();
     }
 
-    async function browserTrajectoriesAccess(mode, operation) {
-      // GitHub Pages project sites for the same account share an origin.
-      const sitePath = new URL('./', document.baseURI).pathname;
-      const db = await new Promise((resolve, reject) => {
-        const request = indexedDB.open('3dbpp-trajectories:' + sitePath, 1);
-        request.onupgradeneeded = () => {
-          request.result.createObjectStore('trajectories', { keyPath: 'id', autoIncrement: true });
-        };
-        request.onsuccess = () => resolve(request.result);
-        request.onerror = () => reject(request.error);
-      });
-      try {
-        return await new Promise((resolve, reject) => {
-          const transaction = db.transaction('trajectories', mode);
-          const request = operation(transaction.objectStore('trajectories'));
-          transaction.oncomplete = () => resolve(request.result);
-          transaction.onabort = () => reject(transaction.error || request.error);
-        });
-      } finally {
-        db.close();
-      }
-    }
-
-    async function listBrowserTrajectories() {
-      try {
-        const records = await browserTrajectoriesAccess('readonly', store => store.getAll());
-        return records.map(({ id, trace, ...item }) => ({
-          ...item, id: 'uploaded/' + id, storageKey: id, source: 'uploaded'
-        })).sort((left, right) => left.name.localeCompare(right.name));
-      } catch (error) {
-        // Built-in trajectories remain available when browser storage is disabled.
-        console.warn('Unable to read imported trajectories', error);
-        return [];
-      }
-    }
-
     function optionLabel(item) {
-      const source = item.source === 'histories' ? t('sourceHistory') : t('sourceUpload');
       const config = ['K' + (item.K == null ? '?' : item.K), 'M' + (item.M == null ? '?' : item.M), 'R' + (item.R == null ? '?' : item.R), 'O' + (item.O == null ? '?' : item.O)].join(' ');
-      return '[' + source + '] ' + item.name + ' · ' + item.data_type + ' · ' + config;
+      return item.name + ' · ' + item.data_type + ' · ' + config;
     }
 
     function setSourceStatus(key, params) {
@@ -1186,16 +1143,9 @@
     async function loadLibraryItem(item) {
       setPhase('loadingFile', { name: item.name });
       try {
-        if (item.storageKey != null) {
-          const record = await browserTrajectoriesAccess('readonly', store => store.get(item.storageKey));
-          if (!record) fail(t('libraryUnavailable'));
-          loadTrace(record.trace, item.name, item.source);
-          setSourceStatus('browserUpload', { name: item.name });
-        } else {
-          const trace = await fetchJson(item.url);
-          loadTrace(trace, item.name, item.source);
-          setSourceStatus('sourcePath', { path: item.source + '/' + item.name });
-        }
+        const trace = await fetchJson(item.url);
+        loadTrace(trace, item.name, item.source);
+        setSourceStatus('sourcePath', { path: item.source + '/' + item.name });
       } catch (error) {
         setPhase('loadFailed', { message: error.message }, true);
       }
@@ -1205,7 +1155,7 @@
       setSourceStatus('readingTrajectories');
       try {
         const payload = await fetchJson('./trajectories.json');
-        state.library = payload.trajectories.concat(await listBrowserTrajectories());
+        state.library = payload.trajectories;
         if (!state.library.length) {
           renderLibraryOptions('');
           setSourceStatus('libraryEmpty');
@@ -1222,24 +1172,6 @@
         setSourceStatus('staticLibraryUnavailable');
         setPhase('libraryUnavailable', {}, true);
         renderAll();
-      }
-    }
-
-    async function importFile(file) {
-      if (!file) return;
-      try {
-        const raw = JSON.parse(await file.text());
-        const { config } = normalizeTrace(raw);
-        const { K, M, R, O, dataType } = config;
-        const key = await browserTrajectoriesAccess('readwrite', store => store.add({
-          name: file.name, data_type: dataType, K, M, R, O, trace: raw
-        }));
-        await refreshLibrary('uploaded/' + key, true);
-      } catch (error) {
-        setPhase('importFailed', { message: error.message }, true);
-        setSourceStatus('uploadNotSaved');
-      } finally {
-        el['trajectory-upload'].value = '';
       }
     }
 
@@ -1290,9 +1222,6 @@
     el['trajectory-select'].addEventListener('change', function () {
       const item = state.library.find(entry => entry.id === this.value);
       if (item) loadLibraryItem(item);
-    });
-    el['trajectory-upload'].addEventListener('change', function () {
-      importFile(this.files && this.files[0]);
     });
     el['export-btn'].addEventListener('click', exportTrace);
     el['language-select'].addEventListener('change', function () {

@@ -36,7 +36,7 @@
       letter-spacing: 0;
     }
     button, input, select { font: inherit; letter-spacing: 0; }
-    button:focus-visible, input:focus-visible, select:focus-visible {
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
       outline: 2px solid var(--ring);
       outline-offset: 2px;
     }
@@ -117,7 +117,6 @@
       padding: 6px 8px;
     }
     .form-control[readonly] { background: var(--muted); }
-    .form-control[type="file"] { padding: 5px 7px; }
     .form-check { display: flex; align-items: center; gap: 8px; color: var(--foreground); }
     .form-check-input { width: 16px; height: 16px; accent-color: var(--viz-series-1); }
     .switch-stack, .source-stack { display: grid; gap: 10px; }
@@ -129,6 +128,8 @@
     .config-facts dt { color: var(--muted-foreground); margin-bottom: 2px; }
     .config-facts dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
     .footer-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .contact-details { display: grid; gap: 4px; font-style: normal; }
+    .contact-details a { justify-self: start; color: var(--foreground); overflow-wrap: anywhere; }
 
     .scene-panel { position: relative; min-width: 0; min-height: 620px; overflow: hidden; background: #687580; }
     #scene-host { position: absolute; inset: 0; }
@@ -207,7 +208,7 @@
   </style>
   <script defer src="./vendor/three.js"></script>
   <script defer src="./vendor/OrbitControls.js"></script>
-  <script defer src="./app.js?v=ui-1"></script>
+  <script defer src="./app.js?v=ui-2"></script>
 </head>
 <body>
   <div class="app-shell" id="bpp-app">
@@ -245,9 +246,6 @@
               <select class="form-select" id="trajectory-select" aria-label="Trajectory file" data-i18n-aria-label="trajectoryFile"></select>
               <button class="btn" id="refresh-btn" type="button" data-i18n="refresh">Refresh</button>
             </div>
-            <label class="form-label" for="trajectory-upload"><span data-i18n="uploadTrajectory">Import trajectory</span>
-              <input class="form-control" id="trajectory-upload" type="file" accept="application/json,.json">
-            </label>
             <p class="source-state text-small text-muted" id="trajectory-source">Reading histories...</p>
           </div>
         </section>
@@ -300,6 +298,14 @@
           <div class="footer-actions">
             <button class="btn" id="export-btn" type="button" disabled data-i18n="exportTrajectory">Export current trajectory</button>
           </div>
+        </section>
+
+        <section class="panel-section">
+          <h2 data-i18n="contact">Contact</h2>
+          <address class="contact-details">
+            <span>Xinpeng Lei</span>
+            <a href="mailto:lxeexp@gmail.com">lxeexp@gmail.com</a>
+          </address>
         </section>
       </aside>
 
