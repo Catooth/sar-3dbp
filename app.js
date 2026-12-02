@@ -1095,7 +1095,9 @@
     }
 
     function renderSourceStatus() {
-      el['trajectory-source'].textContent = translatedText(state.sourceStatus.key, state.sourceStatus.params);
+      const status = translatedText(state.sourceStatus.key, state.sourceStatus.params);
+      el['trajectory-source'].textContent = status;
+      el['trajectory-source'].title = status;
     }
 
     function renderLibraryOptions(preferredId) {
