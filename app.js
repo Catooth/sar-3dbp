@@ -3,7 +3,7 @@
 
   window.__BPP_REPLAY_V2__ = true;
 
-  window.addEventListener('DOMContentLoaded', function () {
+  async function initializeReplay(startup) {
     const I18N = {
       en: {
         threeMissing: 'Three.js is not loaded',
@@ -1137,10 +1137,16 @@
       renderAll();
     }
 
-    async function loadLibraryItem(item) {
+    async function loadLibraryItem(item, startup) {
       setPhase('loadingFile', { name: item.name });
       try {
         const trace = await fetchJson(item.url);
+        startup?.update(85, 'Preparing the first 3D frame…');
+        if (startup) {
+          // Let the progress update paint before building the parcel geometry.
+          await nextFrame();
+          await nextFrame();
+        }
         loadTrace(trace, item.name, item.source);
         setSourceStatus('trajectoriesAvailable', { count: state.library.length, path: item.source + '/' + item.name });
       } catch (error) {
@@ -1148,7 +1154,7 @@
       }
     }
 
-    async function refreshLibrary(preferredId, autoLoad) {
+    async function refreshLibrary(preferredId, autoLoad, startup) {
       setSourceStatus('readingTrajectories');
       try {
         const payload = await fetchJson('./trajectories.json');
@@ -1162,7 +1168,10 @@
         const selected = renderLibraryOptions(preferredId);
         setSourceStatus('trajectoriesAvailable', { count: state.library.length });
         renderAll();
-        if (autoLoad) await loadLibraryItem(selected);
+        if (autoLoad) {
+          startup?.update(65, 'Downloading the first trajectory…');
+          await loadLibraryItem(selected, startup);
+        }
       } catch (error) {
         state.library = [];
         renderLibraryOptions('');
@@ -1299,7 +1308,35 @@
     rebuildContainer();
     resize();
     applyLanguage('en');
+    startup.update(45, 'Loading the trajectory library…');
+    await refreshLibrary('', true, startup);
+    if (!state.ready) {
+      startup.fail(state.library.length
+        ? 'The first trajectory could not be loaded. Reload to try again.'
+        : 'The trajectory library is unavailable. Reload to try again.');
+      return;
+    }
+
+    resize();
+    updateArmGeometry();
+    controls.update();
+    renderer.render(scene, camera);
+    startup.update(100, 'Replay ready');
+    await nextFrame();
+    await nextFrame();
+    startup.finish();
     requestAnimationFrame(animate);
-    refreshLibrary('', true);
+  }
+
+  window.addEventListener('DOMContentLoaded', function () {
+    const startup = window.replayStartup;
+    startup.update(25, 'Starting the 3D renderer…');
+    // Paint the loading screen before starting WebGL initialization.
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      initializeReplay(startup).catch(error => {
+        console.error(error);
+        startup.fail('The 3D replay could not start. Check that WebGL is enabled and reload.');
+      });
+    }));
   });
 })();

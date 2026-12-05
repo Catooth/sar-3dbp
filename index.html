@@ -72,6 +72,25 @@
     h2 { margin-bottom: 8px; font-size: 14px; font-weight: 650; }
 
     .app-shell { min-height: 100vh; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+    .startup[hidden], .startup-progress[hidden], .startup-retry[hidden] { display: none; }
+    body:has(.startup:not([hidden])) { overflow: hidden; }
+    .startup { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 20px; background: var(--background); }
+    .startup-card { width: min(100%, 400px); padding: clamp(18px, 5vw, 28px); border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+    .startup-title { margin-bottom: 12px; font-size: 16px; }
+    .startup-progress { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+    .startup-progress progress { flex: 1; min-width: 0; height: 8px; border: 0; border-radius: 8px; background: var(--muted); color: var(--viz-series-1); accent-color: var(--viz-series-1); overflow: hidden; appearance: none; }
+    .startup-progress progress::-webkit-progress-bar { background: var(--muted); }
+    .startup-progress progress::-webkit-progress-value { background: var(--viz-series-1); transition: width .22s ease; }
+    .startup-progress progress::-moz-progress-bar { background: var(--viz-series-1); }
+    .startup-progress::before { content: ''; width: 12px; height: 12px; flex: none; border: 2px solid var(--border); border-top-color: var(--viz-series-1); border-radius: 50%; animation: startup-spin .8s linear infinite; }
+    @keyframes startup-spin { to { transform: rotate(1turn); } }
+    .startup-percent { min-width: 4ch; text-align: right; font-variant-numeric: tabular-nums; }
+    .startup-message { margin: 0; color: var(--muted-foreground); }
+    .startup-retry { display: inline-block; margin-top: 14px; color: var(--foreground); }
+    @media (prefers-reduced-motion: reduce) {
+      .startup-progress progress::-webkit-progress-value { transition: none; }
+      .startup-progress::before { animation: none; }
+    }
     .topbar {
       min-height: 58px;
       display: flex;
@@ -274,10 +293,67 @@
   </style>
   <script defer src="./vendor/three.js"></script>
   <script defer src="./vendor/OrbitControls.js"></script>
-  <script defer src="./app.js?v=ui-9"></script>
+  <script defer src="./app.js?v=ui-10"></script>
 </head>
 <body>
-  <div class="app-shell" id="bpp-app">
+  <div class="startup" id="replay-startup">
+    <section class="startup-card" aria-labelledby="startup-title">
+      <h2 id="startup-title" class="startup-title">Loading the 3D replay</h2>
+      <div class="startup-progress" id="startup-progress">
+        <progress id="startup-bar" value="10" max="100" aria-label="Replay loading progress"></progress>
+        <span id="startup-percent" class="startup-percent" aria-hidden="true">10%</span>
+      </div>
+      <p class="startup-message" id="startup-message" role="status">Downloading replay scripts…</p>
+      <a class="startup-retry" id="startup-retry" href="./" hidden>Reload the demo</a>
+      <noscript>
+        <style>#startup-progress, #startup-message { display: none; }</style>
+        <p class="startup-message">Enable JavaScript to run the 3D replay.</p>
+      </noscript>
+    </section>
+  </div>
+  <script>
+    (() => {
+      const screen = document.getElementById('replay-startup');
+      const progress = document.getElementById('startup-progress');
+      const bar = document.getElementById('startup-bar');
+      const percent = document.getElementById('startup-percent');
+      const message = document.getElementById('startup-message');
+      const retry = document.getElementById('startup-retry');
+      const timeout = setTimeout(() => fail('Loading is taking longer than expected. You can reload the demo.'), 60000);
+
+      function fail(detail) {
+        clearTimeout(timeout);
+        progress.hidden = true;
+        message.textContent = detail;
+        retry.hidden = false;
+      }
+
+      // Resource errors can occur before the main application script runs.
+      function scriptFailed(event) {
+        if (event.target instanceof HTMLScriptElement && event.target.defer) {
+          fail('A replay script could not be downloaded. Check your connection and reload.');
+        }
+      }
+      window.addEventListener('error', scriptFailed, true);
+
+      window.replayStartup = {
+        update(value, detail) {
+          if (!retry.hidden) return;
+          bar.value = value;
+          percent.textContent = value + '%';
+          message.textContent = detail;
+        },
+        fail,
+        finish() {
+          clearTimeout(timeout);
+          window.removeEventListener('error', scriptFailed, true);
+          screen.hidden = true;
+          document.getElementById('bpp-app').inert = false;
+        }
+      };
+    })();
+  </script>
+  <div class="app-shell" id="bpp-app" inert>
     <header class="topbar">
       <div class="topbar-leading">
         <div class="brand">
